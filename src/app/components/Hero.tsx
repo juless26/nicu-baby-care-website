@@ -1,10 +1,16 @@
 import { Link } from 'react-router';
 import kangarooCare from '../../imports/kangarobe-hero.jpg';
 
+const stats = [
+  { term: 'US preterm births per year', value: '~375K', label: 'Preterm births a year in the US' },
+  { term: 'Share of US babies born preterm', value: '1 in 10', label: 'US babies are born preterm' },
+  { term: 'Preterm births worldwide', value: '13.4M', label: 'Preterm births worldwide in 2020' },
+];
+
 export function Hero() {
   return (
     <section className="bg-[var(--color-cream)]">
-      <div className="max-w-[1440px] mx-auto px-5 lg:px-[60px] py-16 md:py-24 grid md:grid-cols-12 gap-12 md:gap-16 items-center">
+      <div className="max-w-[1440px] mx-auto px-5 lg:px-[60px] pt-16 md:pt-24 pb-12 md:pb-16 grid md:grid-cols-12 gap-12 md:gap-16 items-center">
         <div className="md:col-span-5 space-y-8">
           <p className="text-xs font-normal uppercase tracking-[0.1em] text-[var(--color-primary-deep-teal)]">
             NICU Baby Care
@@ -32,32 +38,6 @@ export function Hero() {
               About us
             </Link>
           </div>
-
-          <div className="pt-8 border-t border-[var(--color-warm-gray-100)] space-y-4">
-            <dl className="grid grid-cols-3 gap-6">
-              <div>
-                <dt className="sr-only">US preterm births per year</dt>
-                <dd className="text-2xl font-normal [font-family:Georgia,serif] text-[var(--color-warm-gray-900)]">~375K</dd>
-                <dd className="text-sm text-[var(--color-warm-gray-600)] mt-1">Preterm births a year in the US</dd>
-              </div>
-              <div>
-                <dt className="sr-only">Share of US babies born preterm</dt>
-                <dd className="text-2xl font-normal [font-family:Georgia,serif] text-[var(--color-warm-gray-900)]">1 in 10</dd>
-                <dd className="text-sm text-[var(--color-warm-gray-600)] mt-1">US babies are born preterm</dd>
-              </div>
-              <div>
-                <dt className="sr-only">Preterm births worldwide</dt>
-                <dd className="text-2xl font-normal [font-family:Georgia,serif] text-[var(--color-warm-gray-900)]">13.4M</dd>
-                <dd className="text-sm text-[var(--color-warm-gray-600)] mt-1">Preterm births worldwide (2020)</dd>
-              </div>
-            </dl>
-            <p className="text-xs text-[var(--color-warm-gray-600)]">
-              Sources:{' '}
-              <a href="https://www.cdc.gov/nchs/products/databriefs/db507.htm" target="_blank" rel="noopener noreferrer" className="underline">CDC, Births in the United States, 2023</a>
-              {' · '}
-              <a href="https://www.who.int/en/news-room/fact-sheets/detail/preterm-birth" target="_blank" rel="noopener noreferrer" className="underline">WHO, Preterm birth fact sheet</a>
-            </p>
-          </div>
         </div>
 
         <div className="md:col-span-7">
@@ -66,6 +46,25 @@ export function Hero() {
             alt="A parent holding their baby skin to skin in the NICU while wearing the Kangarobe"
             className="w-full aspect-[4/5] md:aspect-[5/6] object-cover"
           />
+        </div>
+      </div>
+      <div className="max-w-[1440px] mx-auto px-5 lg:px-[60px] pb-16 md:pb-24">
+        <div className="border-t border-[var(--color-warm-gray-100)] pt-12 md:pt-16">
+          <dl className="grid gap-10 sm:grid-cols-3 sm:gap-8">
+            {stats.map((s) => (
+              <div key={s.value} className="sm:border-l sm:first:border-l-0 sm:pl-8 sm:first:pl-0 border-[var(--color-warm-gray-100)]">
+                <dt className="sr-only">{s.term}</dt>
+                <dd className="text-5xl md:text-6xl leading-none font-normal [font-family:Georgia,serif] text-[#484747]">{s.value}</dd>
+                <dd className="mt-4 text-base text-[var(--color-warm-gray-600)]">{s.label}</dd>
+              </div>
+            ))}
+          </dl>
+          <p className="mt-10 text-xs text-[var(--color-warm-gray-600)]">
+            Sources:{' '}
+            <a href="https://www.cdc.gov/nchs/products/databriefs/db507.htm" target="_blank" rel="noopener noreferrer" className="underline">CDC, Births in the United States, 2023</a>
+            {' · '}
+            <a href="https://www.who.int/en/news-room/fact-sheets/detail/preterm-birth" target="_blank" rel="noopener noreferrer" className="underline">WHO, Preterm birth fact sheet</a>
+          </p>
         </div>
       </div>
     </section>
