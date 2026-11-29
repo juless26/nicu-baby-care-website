@@ -31,7 +31,7 @@ export function Paths() {
   return (
     <section className="py-20 md:py-24 bg-white" aria-labelledby="paths-heading">
       <div className="max-w-[1440px] mx-auto px-5 lg:px-[60px]">
-        <h2 id="paths-heading" className="mb-12 max-w-2xl">Where would you like to start?</h2>
+        <h2 id="paths-heading" className="mb-12 max-w-2xl">Information for families and care teams</h2>
         <div className="grid md:grid-cols-2 gap-6">
           {paths.map((path) => (
             <div key={path.audience} className="border border-[var(--color-warm-gray-100)] p-8 md:p-10 flex flex-col gap-5">
