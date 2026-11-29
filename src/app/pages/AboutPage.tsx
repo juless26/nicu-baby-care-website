@@ -55,7 +55,7 @@ export function AboutPage() {
 
             <div className="space-y-6">
               <div className="flex items-center gap-3">
-                <div className="w-12 h-12 rounded-lg bg-[var(--color-primary-tint)]/30 flex items-center justify-center">
+                <div className="w-12 h-12 rounded-lg bg-[var(--color-primary-deep-teal)]/10 flex items-center justify-center">
                   <Eye className="w-6 h-6 text-[var(--color-primary-deep-teal)]" />
                 </div>
                 <h2>Our Vision</h2>

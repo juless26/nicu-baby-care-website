@@ -20,7 +20,7 @@ export function ImpactStoriesPage() {
       <section className="py-20 bg-white">
         <div className="max-w-4xl mx-auto px-5 lg:px-[60px] text-center">
           <div className="mb-12">
-            <div className="w-20 h-20 mx-auto mb-6 rounded-full bg-[var(--color-primary-tint)]/30 flex items-center justify-center">
+            <div className="w-20 h-20 mx-auto mb-6 rounded-full bg-[var(--color-primary-deep-teal)]/10 flex items-center justify-center">
               <span className="text-4xl">📖</span>
             </div>
             <h2 className="mb-4">Stories Coming Soon</h2>
