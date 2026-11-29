@@ -57,7 +57,7 @@ export function KangarobeEvidence() {
           <p className="text-xs font-normal uppercase tracking-[0.1em] text-[var(--color-primary-deep-teal)]">
             For clinicians and purchasers
           </p>
-          <h2>Evidence &amp; safety</h2>
+          <h2>Evidence &amp; Safety</h2>
           <p className="text-[var(--color-warm-gray-600)] max-w-3xl">
             The Kangarobe was evaluated in a feasibility study in a Level IV NICU and published in the peer-reviewed journal <em>Children</em> in November 2024. This section summarizes what the study found, including its limits.
           </p>

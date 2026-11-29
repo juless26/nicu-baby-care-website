@@ -103,7 +103,7 @@ export function VigilPage() {
 
       <section id="evidence" className="py-16 md:py-20 scroll-mt-24">
         <div className="max-w-4xl mx-auto px-5 lg:px-[60px] space-y-6">
-          <h2>Evidence &amp; safety</h2>
+          <h2>Evidence &amp; Safety</h2>
           <p className="text-[var(--color-warm-gray-600)]">
             There are no study results for Vigil yet. It has not been tested with mothers or babies, and it is not available for use in care. Findings will be added here once a study has been completed and published.
           </p>
