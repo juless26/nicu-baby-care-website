@@ -3,8 +3,8 @@ import { Stethoscope, Lightbulb, Users, Heart } from 'lucide-react';
 const programs = [
   {
     icon: Stethoscope,
-    title: 'Medical Device Innovation',
-    description: 'Supporting the development of cutting-edge monitoring and treatment devices specifically designed for premature and critically ill newborns.',
+    title: 'NICU product innovation support',
+    description: 'We support medical device and product design innovation for premature and critically ill newborns.',
   },
   {
     icon: Lightbulb,
