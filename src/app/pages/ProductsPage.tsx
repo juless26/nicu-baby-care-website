@@ -4,7 +4,7 @@ import { products } from '../data/products';
 
 export function ProductsPage() {
   return (
-    <div className="bg-white pt-24">
+    <div className="bg-white">
       <section className="bg-[var(--color-cream)] py-16 md:py-24">
         <div className="max-w-[1440px] mx-auto px-5 lg:px-[60px] space-y-6">
           <p className="text-xs font-normal uppercase tracking-[0.1em] text-[var(--color-primary-deep-teal)]">Products</p>

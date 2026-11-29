@@ -13,7 +13,7 @@ const nextSteps = [
 
 export function KangarobePage() {
   return (
-    <div className="bg-white pt-24">
+    <div className="bg-white">
       <section className="bg-[var(--color-cream)]">
         <div className="max-w-[1440px] mx-auto px-5 lg:px-[60px] py-16 md:py-24 grid md:grid-cols-2 gap-12 items-center">
           <div className="space-y-6">
