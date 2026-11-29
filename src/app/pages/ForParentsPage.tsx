@@ -1,4 +1,5 @@
-import { Link } from 'react-router';
+import { useEffect, useRef, useState, type KeyboardEvent, type ReactNode } from 'react';
+import { Link, useLocation } from 'react-router';
 
 // Facts and quotes on this page come from:
 // McMillin A, et al. Children. 2024;11(11):1392. doi:10.3390/children11111392
@@ -52,21 +53,119 @@ const questions = [
   },
 ];
 
-export function ForParentsPage() {
+
+// Sources for the "Safe holding during opioid treatment" tab.
+const oudSources = {
+  aapNows: { name: 'American Academy of Pediatrics: Caring for Babies with NOWS', url: 'https://www.healthychildren.org/English/ages-stages/prenatal/Pages/Neonatal-Opioid-Withdrawal-Syndrome.aspx' },
+  aapSleep: { name: 'American Academy of Pediatrics: A Parent\u2019s Guide to Safe Sleep', url: 'https://www.healthychildren.org/English/ages-stages/baby/sleep/Pages/A-Parents-Guide-to-Safe-Sleep.aspx' },
+  cdc: { name: 'CDC: Treatment of Opioid Use Disorder Before, During, and After Pregnancy', url: 'https://www.cdc.gov/opioid-use-during-pregnancy/treatment/index.html' },
+};
+
+type Src = { name: string; url: string };
+
+function SourceLine({ src }: { src: Src[] }) {
   return (
-    <div className="bg-white">
-      <section className="bg-[var(--color-cream)] py-16 md:py-24">
-        <div className="max-w-3xl mx-auto px-5 lg:px-[60px] space-y-6">
-          <p className="text-xs font-normal uppercase tracking-[0.1em] text-[var(--color-primary-deep-teal)]">
-            For parents
-          </p>
-          <h1>Holding your baby in the NICU</h1>
-          <p className="text-lg text-[var(--color-warm-gray-600)]">
-            Wires, tubes and monitors can make it feel impossible to hold your baby. For many families it is possible, with help from your care team.
+    <p className="text-xs text-[var(--color-warm-gray-600)]">
+      Source:{' '}
+      {src.map((s, j) => (
+        <span key={s.url}>
+          {j > 0 && ' \u00b7 '}
+          <a href={s.url} target="_blank" rel="noopener noreferrer" className="underline">{s.name}</a>
+        </span>
+      ))}
+    </p>
+  );
+}
+
+const oudSections: { heading: string; points: string[]; src: Src[] }[] = [
+  {
+    heading: 'What neonatal opioid withdrawal syndrome (NOWS) is',
+    points: [
+      'Babies exposed to opioids before birth, including prescribed treatment medicines, may show signs of withdrawal within a few hours or days of birth.',
+      'Signs can include a lot of crying and fussiness, trembling, broken sleep, loose stools, vomiting, sweating or fever, and frequent yawning and sneezing.',
+      'With supportive care and close follow-up, babies with NOWS can recover.',
+    ],
+    src: [oudSources.aapNows],
+  },
+  {
+    heading: 'Your closeness is part of the care',
+    points: [
+      'When possible, parents may be encouraged to room in with their baby. Cuddling and staying close gives you an active role in comforting your baby and supports bonding.',
+      'Many babies with NOWS settle better with skin-to-skin cuddling in a darkened room with the lights set low, or when snugly swaddled in a soft, light blanket.',
+      'Keeping visitors to a minimum helps keep things quiet and calm, which can also ease symptoms.',
+    ],
+    src: [oudSources.aapNows],
+  },
+  {
+    heading: 'Feeding your baby',
+    points: [
+      'Breastfeeding is generally safe as long as the breastfeeding parent is receiving treatment for opioid use disorder (OUD) and has had no significant recent lapses. Talk with your care team about what is right for you.',
+    ],
+    src: [oudSources.aapNows],
+  },
+  {
+    heading: 'Holding your baby safely when you are tired',
+    points: [
+      'Avoid falling asleep while holding your baby on a couch, soft armchair or cushion. The risk of sleep-related infant death is up to 67 times higher in these places.',
+      'Do not share a bed with your baby if you have taken medicines or other substances that can make it harder to wake up. The risk is more than 10 times higher.',
+      'If you feel sleepy, put your baby down on their back in their own safe sleep space.',
+    ],
+    src: [oudSources.aapSleep],
+  },
+  {
+    heading: 'Keep taking your treatment',
+    points: [
+      'The CDC, ACOG and SAMHSA recommend that mothers with OUD keep taking their medication (such as methadone or buprenorphine) as prescribed after the baby is born. Any change should be planned with your healthcare team.',
+      'Withdrawal signs in a newborn are an expected possibility with these medicines, and they are not a reason to stop treatment.',
+    ],
+    src: [oudSources.cdc],
+  },
+];
+
+function SafeHoldingPanel() {
+  return (
+    <section className="py-16 md:py-20">
+      <div className="max-w-3xl mx-auto px-5 lg:px-[60px] space-y-10">
+        <div className="space-y-4">
+          <h2>Safe holding during opioid treatment</h2>
+          <p className="text-[var(--color-warm-gray-600)]">
+            For mothers in treatment for opioid use disorder and their babies with neonatal opioid withdrawal syndrome. Every family deserves care without stigma, and you are an important part of your baby&rsquo;s recovery.
           </p>
         </div>
-      </section>
+        {oudSections.map((sec) => (
+          <div key={sec.heading} className="space-y-3">
+            <h3>{sec.heading}</h3>
+            <ul className="list-disc pl-5 space-y-2 text-[var(--color-warm-gray-600)]">
+              {sec.points.map((pt) => <li key={pt}>{pt}</li>)}
+            </ul>
+            <SourceLine src={sec.src} />
+          </div>
+        ))}
+        <div className="bg-[var(--color-warm-gray-50)] border border-[var(--color-warm-gray-100)] p-6 space-y-2">
+          <h3 className="text-xl">Need support?</h3>
+          <p className="text-[var(--color-warm-gray-600)]">
+            SAMHSA&rsquo;s National Helpline is free and confidential: <a href="tel:18006624357" className="underline text-[var(--color-primary-deep-teal)]">1-800-662-HELP (4357)</a>.
+          </p>
+          <SourceLine src={[oudSources.cdc]} />
+        </div>
+        <p className="text-sm text-[var(--color-warm-gray-600)] border-t border-[var(--color-warm-gray-100)] pt-6">
+          This page is general information, not medical advice. Always follow the guidance of your baby&rsquo;s care team and your own healthcare provider.
+        </p>
+      </div>
+    </section>
+  );
+}
 
+// Filing-cabinet tabs. To add a resource, add an entry here.
+// `anchors` are in-page links (like #questions) that should open that tab.
+const resourceTabs: { id: string; label: string; anchors: string[]; panel: () => ReactNode }[] = [
+  { id: 'kangaroo-care-tab', label: 'Kangaroo care', anchors: ['kangaroo-care', 'parent-voices', 'questions'], panel: () => <KangarooCarePanel /> },
+  { id: 'safe-holding', label: 'Safe holding during opioid treatment', anchors: ['safe-holding'], panel: () => <SafeHoldingPanel /> },
+];
+
+function KangarooCarePanel() {
+  return (
+    <>
       <section id="kangaroo-care" className="py-16 md:py-20 scroll-mt-24">
         <div className="max-w-3xl mx-auto px-5 lg:px-[60px] space-y-6">
           <h2>Kangaroo care, explained</h2>
@@ -136,6 +235,91 @@ export function ForParentsPage() {
           </p>
         </div>
       </section>
+    </>
+  );
+}
+
+export function ForParentsPage() {
+  const { hash } = useLocation();
+  const findTab = (h: string) => {
+    const id = h.replace('#', '');
+    const i = resourceTabs.findIndex((t) => t.id === id || t.anchors.includes(id));
+    return i < 0 ? 0 : i;
+  };
+  const [active, setActive] = useState(() => findTab(hash));
+  const tabRefs = useRef<(HTMLButtonElement | null)[]>([]);
+
+  useEffect(() => {
+    if (!hash) return;
+    setActive(findTab(hash));
+    requestAnimationFrame(() => document.getElementById(hash.slice(1))?.scrollIntoView());
+  }, [hash]);
+
+  const select = (i: number) => {
+    setActive(i);
+    tabRefs.current[i]?.focus();
+  };
+  const onKey = (e: KeyboardEvent<HTMLButtonElement>) => {
+    const n = resourceTabs.length;
+    if (e.key === 'ArrowRight') { e.preventDefault(); select((active + 1) % n); }
+    else if (e.key === 'ArrowLeft') { e.preventDefault(); select((active - 1 + n) % n); }
+    else if (e.key === 'Home') { e.preventDefault(); select(0); }
+    else if (e.key === 'End') { e.preventDefault(); select(n - 1); }
+  };
+
+  return (
+    <div className="bg-white">
+      <section className="bg-[var(--color-cream)] pt-16 md:pt-24">
+        <div className="max-w-5xl mx-auto px-5 lg:px-[60px] space-y-6">
+          <p className="text-xs font-normal uppercase tracking-[0.1em] text-[var(--color-primary-deep-teal)]">
+            Family resources
+          </p>
+          <h1>Resources for NICU families</h1>
+          <p className="text-lg text-[var(--color-warm-gray-600)] max-w-3xl">
+            Practical, cited information for holding and comforting your baby. Choose a topic below.
+          </p>
+          <div role="tablist" aria-label="Family resource topics" className="flex gap-1 overflow-x-auto pt-6 -mb-px">
+            {resourceTabs.map((t, i) => {
+              const selected = i === active;
+              return (
+                <button
+                  key={t.id}
+                  ref={(el) => { tabRefs.current[i] = el; }}
+                  id={`tab-${t.id}`}
+                  role="tab"
+                  type="button"
+                  aria-selected={selected}
+                  aria-controls={`panel-${t.id}`}
+                  tabIndex={selected ? 0 : -1}
+                  onClick={() => setActive(i)}
+                  onKeyDown={onKey}
+                  className={`shrink-0 px-5 py-3 text-sm md:text-base rounded-t-lg border border-b-0 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-primary-deep-teal)] ${
+                    selected
+                      ? 'bg-white border-[var(--color-warm-gray-100)] text-[var(--color-primary-deep-teal)] font-medium'
+                      : 'bg-[var(--color-warm-gray-50)] border-transparent text-[var(--color-warm-gray-600)] hover:text-[var(--color-primary-deep-teal)]'
+                  }`}
+                >
+                  {t.label}
+                </button>
+              );
+            })}
+          </div>
+        </div>
+      </section>
+
+      {resourceTabs.map((t, i) => (
+        <div
+          key={t.id}
+          id={`panel-${t.id}`}
+          role="tabpanel"
+          aria-labelledby={`tab-${t.id}`}
+          hidden={i !== active}
+          tabIndex={0}
+          className="border-t border-[var(--color-warm-gray-100)] focus-visible:outline-none"
+        >
+          {i === active && t.panel()}
+        </div>
+      ))}
     </div>
   );
 }
