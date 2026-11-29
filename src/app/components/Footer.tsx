@@ -1,4 +1,4 @@
-import { Heart } from 'lucide-react';
+import logoMark from '../../imports/logo-mark.png';
 import { Link } from 'react-router';
 
 export function Footer() {
@@ -8,8 +8,8 @@ export function Footer() {
         <div className="grid md:grid-cols-4 gap-12 mb-12">
           <div className="md:col-span-2">
             <div className="flex items-center gap-2 mb-4">
-              <Heart className="w-6 h-6 text-white/80" fill="currentColor" aria-hidden="true" />
-              <span className="text-xl">NICU Baby Care</span>
+              <img src={logoMark} alt="" aria-hidden="true" className="h-10 w-auto brightness-0 invert opacity-80" />
+              <span className="text-xl [font-family:Georgia,serif]">NICU Baby Care</span>
             </div>
             <p className="text-white/70 leading-relaxed">
               A nonprofit organization dedicated to launching innovative products that improve care for NICU babies worldwide.
