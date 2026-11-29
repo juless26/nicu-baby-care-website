@@ -2,7 +2,7 @@ import nicuCare from '../../imports/110A0283-1-900x600.jpg';
 
 export function Mission() {
   return (
-    <section className="py-24 bg-white">
+    <section className="pt-0 pb-20 md:pb-24 bg-white">
       <div className="max-w-[1440px] mx-auto px-5 lg:px-[60px]">
         <div className="grid md:grid-cols-5 gap-12 items-center">
           <div className="md:col-span-2">
