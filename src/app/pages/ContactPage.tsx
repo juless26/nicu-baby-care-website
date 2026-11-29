@@ -28,7 +28,7 @@ export function ContactPage() {
   return (
     <div className="pt-24 pb-16">
       {/* Hero Section */}
-      <section className="bg-gradient-to-br from-[var(--color-primary-deep-teal)] to-[var(--color-primary-soft-blue)] text-white py-20">
+      <section className="bg-gradient-to-br from-[var(--color-primary-deep-teal)] to-[var(--color-primary-deep-teal)] text-white py-20">
         <div className="max-w-7xl mx-auto px-6 text-center">
           <h1 className="mb-6 text-white">Get in Touch</h1>
           <p className="text-xl text-white/90 leading-relaxed max-w-3xl mx-auto">
@@ -52,24 +52,24 @@ export function ContactPage() {
 
               <div className="space-y-6">
                 <div className="flex gap-4">
-                  <div className="flex-shrink-0 w-12 h-12 rounded-lg bg-[var(--color-primary-soft-blue)]/10 flex items-center justify-center">
-                    <Mail className="w-6 h-6 text-[var(--color-primary-soft-blue)]" />
+                  <div className="flex-shrink-0 w-12 h-12 rounded-lg bg-[var(--color-primary-deep-teal)]/10 flex items-center justify-center">
+                    <Mail className="w-6 h-6 text-[var(--color-primary-deep-teal)]" />
                   </div>
                   <div>
                     <h4 className="mb-1">Email</h4>
-                    <a href="mailto:info@nicubabycare.com" className="text-[var(--color-primary-soft-blue)] hover:underline">
+                    <a href="mailto:info@nicubabycare.com" className="text-[var(--color-primary-deep-teal)] hover:underline">
                       info@nicubabycare.com
                     </a>
                   </div>
                 </div>
 
                 <div className="flex gap-4">
-                  <div className="flex-shrink-0 w-12 h-12 rounded-lg bg-[var(--color-primary-soft-blue)]/10 flex items-center justify-center">
-                    <Phone className="w-6 h-6 text-[var(--color-primary-soft-blue)]" />
+                  <div className="flex-shrink-0 w-12 h-12 rounded-lg bg-[var(--color-primary-deep-teal)]/10 flex items-center justify-center">
+                    <Phone className="w-6 h-6 text-[var(--color-primary-deep-teal)]" />
                   </div>
                   <div>
                     <h4 className="mb-1">Phone</h4>
-                    <a href="tel:+16507769672" className="text-[var(--color-primary-soft-blue)] hover:underline">
+                    <a href="tel:+16507769672" className="text-[var(--color-primary-deep-teal)] hover:underline">
                       (650) 776-9672
                     </a>
                   </div>
@@ -93,7 +93,7 @@ export function ContactPage() {
                       required
                       value={formData.name}
                       onChange={handleChange}
-                      className="w-full px-4 py-3 rounded-lg border border-[var(--color-warm-gray-300)] bg-white focus:outline-none focus:ring-2 focus:ring-[var(--color-primary-soft-blue)]"
+                      className="w-full px-4 py-3 rounded-lg border border-[var(--color-warm-gray-300)] bg-white focus:outline-none focus:ring-2 focus:ring-[var(--color-primary-deep-teal)]"
                       placeholder="John Smith"
                     />
                   </div>
@@ -109,7 +109,7 @@ export function ContactPage() {
                       required
                       value={formData.email}
                       onChange={handleChange}
-                      className="w-full px-4 py-3 rounded-lg border border-[var(--color-warm-gray-300)] bg-white focus:outline-none focus:ring-2 focus:ring-[var(--color-primary-soft-blue)]"
+                      className="w-full px-4 py-3 rounded-lg border border-[var(--color-warm-gray-300)] bg-white focus:outline-none focus:ring-2 focus:ring-[var(--color-primary-deep-teal)]"
                       placeholder="john@example.com"
                     />
                   </div>
@@ -124,7 +124,7 @@ export function ContactPage() {
                       name="phone"
                       value={formData.phone}
                       onChange={handleChange}
-                      className="w-full px-4 py-3 rounded-lg border border-[var(--color-warm-gray-300)] bg-white focus:outline-none focus:ring-2 focus:ring-[var(--color-primary-soft-blue)]"
+                      className="w-full px-4 py-3 rounded-lg border border-[var(--color-warm-gray-300)] bg-white focus:outline-none focus:ring-2 focus:ring-[var(--color-primary-deep-teal)]"
                       placeholder="(555) 123-4567"
                     />
                   </div>
@@ -139,7 +139,7 @@ export function ContactPage() {
                       required
                       value={formData.interest}
                       onChange={handleChange}
-                      className="w-full px-4 py-3 rounded-lg border border-[var(--color-warm-gray-300)] bg-white focus:outline-none focus:ring-2 focus:ring-[var(--color-primary-soft-blue)]"
+                      className="w-full px-4 py-3 rounded-lg border border-[var(--color-warm-gray-300)] bg-white focus:outline-none focus:ring-2 focus:ring-[var(--color-primary-deep-teal)]"
                     >
                       <option value="">Select an option</option>
                       <option value="partnership">Partnership Opportunities</option>
@@ -162,7 +162,7 @@ export function ContactPage() {
                       value={formData.message}
                       onChange={handleChange}
                       rows={6}
-                      className="w-full px-4 py-3 rounded-lg border border-[var(--color-warm-gray-300)] bg-white focus:outline-none focus:ring-2 focus:ring-[var(--color-primary-soft-blue)] resize-none"
+                      className="w-full px-4 py-3 rounded-lg border border-[var(--color-warm-gray-300)] bg-white focus:outline-none focus:ring-2 focus:ring-[var(--color-primary-deep-teal)] resize-none"
                       placeholder="Tell us more about your interest..."
                     />
                   </div>

@@ -6,24 +6,22 @@ NICU Baby Care is a nonprofit organization dedicated to launching innovative pro
 
 ## Aesthetic Direction
 
-**Swiss modernist with humanist warmth** — Clean, precise layouts with generous breathing room, softened by warm neutrals and carefully chosen serif typography for key moments. Professional enough for healthcare stakeholders, approachable enough for families.
+**Calm, clinical-grade clarity with human warmth.** A neutral base (white and warm off-white), one muted accent color (deep teal), large real photography of parents and babies in natural light, and one clean sans-serif (Inter) with generous spacing. No clip art, no pastels, no decorative shapes. Professional enough for clinicians and purchasers, approachable enough for families.
+
+The homepage offers two clear paths: one for parents (`/for-parents`) and one for clinicians and purchasers (`/evidence`).
+
+**Evidence rule:** every medical or study claim on the site must come from a published source and link to it. Results about the Kangarobe come only from McMillin et al., *Children* 2024;11(11):1392 (doi:10.3390/children11111392).
 
 ## Color Palette
 
-### Primary Colors
+### Accent (the only accent color)
 ```css
---color-primary-soft-blue: #4A90A4;     /* Calm, trustworthy - primary brand color */
---color-primary-deep-teal: #2C5F6F;     /* Stability, depth - headers and emphasis */
---color-primary-sky: #A8D5E2;           /* Hope, lightness - accents and highlights */
+--color-primary-deep-teal: #2C5F6F;        /* Buttons, links, small labels, logo */
+--color-primary-deep-teal-hover: #224B58;  /* Hover state for teal buttons */
+--color-primary-tint: #E3ECEE;             /* Very subtle teal fills, e.g. icon backgrounds */
 ```
 
-### Supporting Colors
-```css
---color-warm-peach: #F4C7A2;            /* Warmth, care - highlights and CTAs */
---color-soft-pink: #F4A5B9;             /* Compassion, love - heart icons and accents */
---color-soft-lavender: #E6D5E8;         /* Gentle, supportive - secondary accents */
---color-sage: #B8C5B4;                   /* Growth, renewal - subtle backgrounds */
-```
+The earlier pastel palette (soft blue, sky, peach, pink, lavender, sage) was retired in November 2026. Do not reintroduce it.
 
 ### Neutrals
 ```css
@@ -40,14 +38,13 @@ NICU Baby Care is a nonprofit organization dedicated to launching innovative pro
 --color-success: #7BA977;
 --color-warning: #E8A956;
 --color-error: #D17A6F;
---color-info: #4A90A4;
+--color-info: #2C5F6F;
 ```
 
 ## Typography
 
 ### Font Families
 ```css
---font-display: 'Lora', Georgia, serif;
 --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
 --font-mono: 'JetBrains Mono', 'SF Mono', Consolas, monospace;
 ```
@@ -127,65 +124,47 @@ NICU Baby Care is a nonprofit organization dedicated to launching innovative pro
 
 ### Buttons
 
-**Primary Button**
-- Background: `--color-primary-soft-blue`
-- Text: white, `--font-body`, `--font-semibold`
-- Padding: 12px 24px
-- Border radius: 6px
-- Hover: darken by 10%
+**Primary**: background `--color-primary-deep-teal`, white text, medium weight, 12px 24px padding, 4px radius, hover `--color-primary-deep-teal-hover`.
 
-**Secondary Button**
-- Background: transparent
-- Border: 2px solid `--color-primary-deep-teal`
-- Text: `--color-primary-deep-teal`, `--font-body`, `--font-semibold`
-- Padding: 10px 22px
-- Border radius: 6px
-- Hover: background `--color-warm-gray-50`
+**Secondary**: transparent, 1px `--color-primary-deep-teal` border and text, 4px radius, hover `--color-primary-tint`.
 
-**Accent Button**
-- Background: `--color-warm-peach`
-- Text: `--color-warm-gray-900`, `--font-body`, `--font-semibold`
-- Padding: 12px 24px
-- Border radius: 6px
-- Hover: darken by 10%
+**Text link**: `--color-primary-deep-teal`, underlined, used for secondary actions next to a primary button.
+
+Use a styled `<Link>` for navigation. Don't put a `<button>` inside a `<Link>`.
+
+### Labels
+
+Small uppercase label above a heading instead of pill badges: 12px, semibold, letter-spacing 0.12em, `--color-primary-deep-teal`.
 
 ### Cards
 
-```
-Background: white
-Border: 1px solid --color-warm-gray-100
-Border radius: 8px
-Padding: 32px
-Shadow: 0 2px 8px rgba(0,0,0,0.04)
-Hover shadow: 0 4px 16px rgba(0,0,0,0.08)
-```
+Use sparingly. White background, 1px `--color-warm-gray-100` border, no radius, no shadow, 32 to 40px padding.
 
 ### Headers
 
-- H1: `--font-display`, `--text-5xl`, `--font-semibold`, `--color-warm-gray-900`
-- H2: `--font-display`, `--text-4xl`, `--font-semibold`, `--color-warm-gray-900`
-- H3: `--font-body`, `--text-2xl`, `--font-semibold`, `--color-warm-gray-900`
-- H4: `--font-body`, `--text-xl`, `--font-semibold`, `--color-warm-gray-900`
+- H1: Inter, about 48px (scales down on phones), semibold, letter-spacing -0.02em, `--color-warm-gray-900`
+- H2: Inter, about 36px, semibold, letter-spacing -0.015em
+- H3: Inter, `--text-2xl`, semibold
+- H4: Inter, `--text-xl`, semibold
 
 ### Body Text
 
-- Default: `--font-body`, `--text-base`, `--font-normal`, `--color-warm-gray-600`
-- Large: `--text-lg`, `--leading-relaxed`
+- Default: Inter, `--text-base`, line height 1.7, `--color-warm-gray-600`
+- Large: `--text-lg`
 - Small: `--text-sm`
 
 ## Imagery Guidelines
 
 ### Photography Style
-- Authentic, documentary-style images
-- Warm color grading
-- Natural lighting preferred
-- Focus on hands, care, connection
-- Avoid overly clinical or sterile hospital aesthetics
+- Large, real photos of parents and babies in natural light
+- Square corners, no drop shadows, no decorative shapes behind photos
+- Get permission from every family shown
+- No clip art, illustrations or pastel overlays
 
 ### Iconography
 - Line-based icons with 2px stroke
 - Rounded corners (1px radius)
-- Monochrome or use primary color palette
+- Monochrome, in `--color-primary-deep-teal` or gray
 - 24px default size
 
 ## Motion & Interaction
@@ -205,7 +184,7 @@ Hover shadow: 0 4px 16px rgba(0,0,0,0.08)
 - Scale transforms (1.02 - 1.05) for cards/images
 
 ### Focus States
-- 2px outline with `--color-primary-soft-blue`
+- 2px outline with `--color-primary-deep-teal`
 - 2px offset
 - Never remove focus indicators
 

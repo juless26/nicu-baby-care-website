@@ -7,16 +7,22 @@ import { ImpactStoriesPage } from './pages/ImpactStoriesPage';
 import { DonatePage } from './pages/DonatePage';
 import { InternshipsPage } from './pages/InternshipsPage';
 import { ContactPage } from './pages/ContactPage';
+import { EvidencePage } from './pages/EvidencePage';
+import { ForParentsPage } from './pages/ForParentsPage';
+import { ScrollToHash } from './components/ScrollToHash';
 
 export default function App() {
   return (
     <BrowserRouter>
+      <ScrollToHash />
       <div className="min-h-screen">
         <Header />
         <main className="pt-16">
           <Routes>
             <Route path="/" element={<HomePage />} />
             <Route path="/about" element={<AboutPage />} />
+            <Route path="/for-parents" element={<ForParentsPage />} />
+            <Route path="/evidence" element={<EvidencePage />} />
             <Route path="/impact-stories" element={<ImpactStoriesPage />} />
             <Route path="/donate" element={<DonatePage />} />
             <Route path="/internships" element={<InternshipsPage />} />

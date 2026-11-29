@@ -8,7 +8,7 @@ export function Footer() {
         <div className="grid md:grid-cols-4 gap-12 mb-12">
           <div className="md:col-span-2">
             <div className="flex items-center gap-2 mb-4">
-              <Heart className="w-6 h-6 text-[var(--color-soft-pink)]" fill="currentColor" />
+              <Heart className="w-6 h-6 text-white/80" fill="currentColor" aria-hidden="true" />
               <span className="text-xl">NICU Baby Care</span>
             </div>
             <p className="text-white/70 leading-relaxed">
@@ -19,19 +19,19 @@ export function Footer() {
           <div>
             <h4 className="mb-4 text-white">Quick Links</h4>
             <ul className="space-y-3 text-white/70">
-              <li><Link to="/about" className="hover:text-[var(--color-warm-peach)] transition-colors">About Us</Link></li>
-              <li><Link to="/" className="hover:text-[var(--color-warm-peach)] transition-colors">Activities</Link></li>
-              <li><Link to="/impact-stories" className="hover:text-[var(--color-warm-peach)] transition-colors">Impact Stories</Link></li>
+              <li><Link to="/about" className="hover:text-white transition-colors">About Us</Link></li>
+              <li><Link to="/for-parents" className="hover:text-white transition-colors">For parents</Link></li>
+              <li><Link to="/evidence" className="hover:text-white transition-colors">Evidence &amp; safety</Link></li>
             </ul>
           </div>
 
           <div>
             <h4 className="mb-4 text-white">Get Involved</h4>
             <ul className="space-y-3 text-white/70">
-              <li><Link to="/donate" className="hover:text-[var(--color-warm-peach)] transition-colors">Donate</Link></li>
-              <li><Link to="/partner" className="hover:text-[var(--color-warm-peach)] transition-colors">Partner With Us</Link></li>
-              <li><Link to="/internships" className="hover:text-[var(--color-warm-peach)] transition-colors">Internships</Link></li>
-              <li><Link to="/contact" className="hover:text-[var(--color-warm-peach)] transition-colors">Contact</Link></li>
+              <li><Link to="/donate" className="hover:text-white transition-colors">Donate</Link></li>
+              <li><Link to="/partner" className="hover:text-white transition-colors">Partner With Us</Link></li>
+              <li><Link to="/internships" className="hover:text-white transition-colors">Internships</Link></li>
+              <li><Link to="/contact" className="hover:text-white transition-colors">Contact</Link></li>
             </ul>
           </div>
         </div>
