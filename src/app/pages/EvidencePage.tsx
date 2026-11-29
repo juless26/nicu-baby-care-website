@@ -77,7 +77,7 @@ export function EvidencePage() {
         <div className="max-w-4xl mx-auto px-5 lg:px-[60px] space-y-6">
           <h2>What the Kangarobe is</h2>
           <p className="text-[var(--color-warm-gray-600)] max-w-3xl">
-            A soft, full-coverage garment worn by the parent during kangaroo care. It is made of machine-washable 60% cotton and 40% polyester and comes in one size that fits most. A belt supports the baby. Snaps and loops across the shoulders and chest hold disposable, single-use Velcro&reg; wraps that secure respiratory, feeding and vascular lines. It is designed for low- and high-flow nasal cannula, CPAP and ventilator tubing. A vertical access window lets nurses do heel sticks and checks without interrupting kangaroo care.
+            A soft, full-coverage garment worn by the parent during kangaroo care. It is made of machine-washable 60% cotton and 40% polyester and comes in one size that fits most. A belt supports the baby. Snaps and loops across the shoulders and chest hold disposable, single-use Velcro&reg; wraps that secure respiratory, feeding and vascular lines. It is designed for low- and high-flow nasal cannula, CPAP and ventilator tubing. A vertical access window lets nurses perform heel sticks and assessments without interrupting kangaroo care.
           </p>
         </div>
       </section>
