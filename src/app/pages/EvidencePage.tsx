@@ -164,7 +164,22 @@ export function EvidencePage() {
         </div>
       </section>
 
-      <section className="py-16 md:py-20">
+      <section id="regulatory" className="py-16 md:py-20 scroll-mt-24">
+        <div className="max-w-4xl mx-auto px-6 space-y-6">
+          <h2>Regulatory status</h2>
+          <p className="text-[var(--color-warm-gray-600)] max-w-3xl">
+            The Kangarobe is a Class I medical device that is exempt from FDA premarket notification (510(k)). This means it did not need FDA clearance before it could be sold. It is not &ldquo;FDA approved&rdquo; or &ldquo;FDA cleared.&rdquo; Like all medical devices, it remains subject to the FDA&rsquo;s general controls.
+          </p>
+          <p className="text-sm text-[var(--color-warm-gray-600)]">
+            Learn more:{' '}
+            <a href="https://www.fda.gov/medical-devices/classify-your-medical-device/class-i-and-class-ii-device-exemptions" target="_blank" rel="noopener noreferrer" className="underline">FDA, Class I and II device exemptions</a>
+            {' · '}
+            <a href="https://www.fda.gov/medical-devices/regulatory-controls/general-controls-medical-devices" target="_blank" rel="noopener noreferrer" className="underline">FDA, General controls for medical devices</a>
+          </p>
+        </div>
+      </section>
+
+      <section className="py-16 md:py-20 bg-[var(--color-warm-gray-50)]">
         <div className="max-w-4xl mx-auto px-6 space-y-6">
           <h2>Disclosures</h2>
           <p className="text-[var(--color-warm-gray-600)]">

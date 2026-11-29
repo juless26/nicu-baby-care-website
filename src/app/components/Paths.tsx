@@ -20,6 +20,7 @@ const paths = [
     links: [
       { label: 'Study summary and results', to: '/evidence#results' },
       { label: 'Safety findings and limitations', to: '/evidence#safety' },
+      { label: 'Regulatory status', to: '/evidence#regulatory' },
       { label: 'Contact us about your unit', to: '/contact' },
     ],
     cta: { label: 'View the evidence', to: '/evidence' },
