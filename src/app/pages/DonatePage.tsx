@@ -51,7 +51,8 @@ export function DonatePage() {
           ) : (
             <div className="border border-dashed border-[var(--color-primary-deep-teal)] bg-[var(--color-warm-gray-50)] p-10 text-center space-y-4">
               <p className="[font-family:Georgia,serif] text-2xl text-[var(--color-warm-gray-900)]">
-                Online giving is coming soon
+                Online giving is coming soon via{' '}
+                <a href="https://www.zeffy.com" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 decoration-1 text-[var(--color-primary-deep-teal)] hover:no-underline">zeffy.com</a>
               </p>
               <p className="text-[var(--color-warm-gray-600)] max-w-xl mx-auto">
                 We are setting up a secure donation form. Until it is ready, please contact us if you would like to give.
