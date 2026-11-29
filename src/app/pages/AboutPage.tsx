@@ -55,10 +55,14 @@ export function AboutPage() {
               <h2 className="mb-6">Our Story</h2>
               <div className="space-y-4 text-[var(--color-warm-gray-600)] leading-relaxed">
                 <p>
-                  NICU Baby Care was founded with a clear purpose: to bridge the gap between innovative medical technology and the families who need it most.
+                  NICU Baby Care was started by{' '}
+                  <a href="https://cpqcc.org/people/william-rhine" target="_blank" rel="noopener noreferrer" className="text-[var(--color-primary-deep-teal)] underline underline-offset-4">Dr. William Rhine</a>, Professor of Pediatrics at Stanford Medicine and medical director of the Neonatal Intensive Care Unit at Lucile Packard Children&rsquo;s Hospital for 15 years. He is also an author of the Kangarobe clinical study.
                 </p>
                 <p>
-                  Every year, approximately 15 million babies are born prematurely worldwide. These tiny fighters face significant health challenges, and the quality of care they receive in their first days, weeks, and months can make all the difference.
+                  He founded it with a clear purpose: to bridge the gap between innovative medical technology and the families who need it most.
+                </p>
+                <p>
+                  Every year, about 13.4 million babies are born preterm worldwide (<a href="https://www.who.int/en/news-room/fact-sheets/detail/preterm-birth" target="_blank" rel="noopener noreferrer" className="underline">WHO</a>). These tiny fighters face significant health challenges, and the quality of care they receive in their first days, weeks, and months can make all the difference.
                 </p>
                 <p>
                   We believe that innovation has the power to save lives. By supporting the development and deployment of cutting-edge NICU products—from advanced monitoring systems to comfort-enhancing devices—we're working to give every baby the best possible start.
