@@ -26,7 +26,7 @@ export function Hero() {
 
           <div className="flex flex-wrap items-center gap-6">
             <Link
-              to="/evidence"
+              to="/products/kangarobe#evidence"
               className="px-6 py-3 rounded font-medium bg-[var(--color-primary-deep-teal)] text-white hover:bg-[var(--color-primary-deep-teal-hover)] transition-colors"
             >
               See the research

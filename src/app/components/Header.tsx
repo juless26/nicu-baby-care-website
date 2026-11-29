@@ -6,7 +6,6 @@ import logoMark from '../../imports/logo-mark.png';
 
 const navLinks = [
   { to: '/for-parents', label: 'For Parents' },
-  { to: '/evidence', label: 'Evidence & Safety' },
   { to: '/about', label: 'About' },
   { to: '/contact', label: 'Contact' },
 ];

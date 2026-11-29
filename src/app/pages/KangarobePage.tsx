@@ -1,13 +1,12 @@
 import { Link } from 'react-router';
 import { ArrowRight } from 'lucide-react';
 import kangarobeHero from '../../imports/kangarobe-hero.jpg';
+import { KangarobeEvidence } from '../components/KangarobeEvidence';
 
 const STUDY_URL = 'https://www.mdpi.com/2227-9067/11/11/1392';
 
 const nextSteps = [
   { label: 'For parents: kangaroo care and what families said', to: '/for-parents' },
-  { label: 'Evidence & safety: the published study', to: '/evidence' },
-  { label: 'Regulatory status', to: '/evidence#regulatory' },
   { label: 'Ask about bringing the Kangarobe to your unit', to: '/contact' },
 ];
 
@@ -41,7 +40,9 @@ export function KangarobePage() {
         </div>
       </section>
 
-      <section className="py-16 md:py-20 bg-[var(--color-warm-gray-50)]">
+      <KangarobeEvidence />
+
+      <section className="py-16 md:py-20 border-t border-[var(--color-warm-gray-100)]">
         <div className="max-w-4xl mx-auto px-5 lg:px-[60px] space-y-6">
           <h2>Learn more</h2>
           <ul className="space-y-3">

@@ -1,7 +1,7 @@
 import { useEffect } from 'react';
 import { useLocation } from 'react-router';
 
-// Scrolls to the top on page change, or to #section links like /evidence#results.
+// Scrolls to the top on page change, or to #section links like /products/kangarobe#results.
 export function ScrollToHash() {
   const { pathname, hash } = useLocation();
 

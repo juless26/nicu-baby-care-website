@@ -1,4 +1,3 @@
-import { Link } from 'react-router';
 
 // Every number and finding on this page comes from:
 // McMillin A, Presser Aiden A, Sherman JP, Crystal RA, Rhine WD.
@@ -50,17 +49,17 @@ function SurveyBar({ positive, negative }: { positive: number; negative: number 
   );
 }
 
-export function EvidencePage() {
+export function KangarobeEvidence() {
   return (
-    <div className="bg-white">
-      <section className="bg-[var(--color-cream)] py-16 md:py-24">
+    <div className="bg-white" >
+      <section id="evidence" className="py-16 md:py-20 scroll-mt-24 border-t border-[var(--color-warm-gray-100)]">
         <div className="max-w-4xl mx-auto px-5 lg:px-[60px] space-y-6">
           <p className="text-xs font-normal uppercase tracking-[0.1em] text-[var(--color-primary-deep-teal)]">
             For clinicians and purchasers
           </p>
-          <h1>Evidence &amp; safety</h1>
-          <p className="text-lg text-[var(--color-warm-gray-600)] max-w-2xl">
-            The Kangarobe&trade; was evaluated in a feasibility study in a Level IV NICU and published in the peer-reviewed journal <em>Children</em> in November 2024. This page summarizes what the study found, including its limits. The Kangarobe is the first product NICU Baby Care supports; evidence for future products will be added here as it becomes available.
+          <h2>Evidence &amp; safety</h2>
+          <p className="text-[var(--color-warm-gray-600)] max-w-3xl">
+            The Kangarobe was evaluated in a feasibility study in a Level IV NICU and published in the peer-reviewed journal <em>Children</em> in November 2024. This section summarizes what the study found, including its limits.
           </p>
           <a
             href={STUDY_URL}
@@ -70,15 +69,6 @@ export function EvidencePage() {
           >
             Read the full study
           </a>
-        </div>
-      </section>
-
-      <section className="py-16 md:py-20">
-        <div className="max-w-4xl mx-auto px-5 lg:px-[60px] space-y-6">
-          <h2>What the Kangarobe is</h2>
-          <p className="text-[var(--color-warm-gray-600)] max-w-3xl">
-            A soft, full-coverage garment worn by the parent during kangaroo care. It is made of machine-washable 60% cotton and 40% polyester and comes in one size that fits most. A belt supports the baby. Snaps and loops across the shoulders and chest hold disposable, single-use Velcro&reg; wraps that secure respiratory, feeding and vascular lines. It is designed for low- and high-flow nasal cannula, CPAP and ventilator tubing. A vertical access window lets nurses perform heel sticks and assessments without interrupting kangaroo care.
-          </p>
         </div>
       </section>
 
@@ -196,11 +186,6 @@ export function EvidencePage() {
             <a href={STUDY_URL} target="_blank" rel="noopener noreferrer" className="text-[var(--color-primary-deep-teal)] underline underline-offset-4 break-words">
               doi.org/10.3390/children11111392
             </a>
-          </p>
-          <p className="pt-4">
-            <Link to="/contact" className="font-medium text-[var(--color-primary-deep-teal)] underline underline-offset-4 hover:no-underline">
-              Contact us about bringing the Kangarobe to your unit
-            </Link>
           </p>
         </div>
       </section>

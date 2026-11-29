@@ -18,12 +18,12 @@ const paths = [
     title: 'Bring the Kangarobe to your unit',
     description: 'A feasibility study with 25 infant-parent pairs in a Level IV NICU, published in Children (2024).',
     links: [
-      { label: 'Study summary and results', to: '/evidence#results' },
-      { label: 'Safety findings and limitations', to: '/evidence#safety' },
-      { label: 'Regulatory status', to: '/evidence#regulatory' },
+      { label: 'Study summary and results', to: '/products/kangarobe#results' },
+      { label: 'Safety findings and limitations', to: '/products/kangarobe#safety' },
+      { label: 'Regulatory status', to: '/products/kangarobe#regulatory' },
       { label: 'Contact us about your unit', to: '/contact' },
     ],
-    cta: { label: 'View the evidence', to: '/evidence' },
+    cta: { label: 'View the evidence', to: '/products/kangarobe#evidence' },
   },
 ];
 
