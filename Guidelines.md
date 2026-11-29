@@ -6,7 +6,7 @@ NICU Baby Care is a nonprofit organization dedicated to launching innovative pro
 
 ## Aesthetic Direction
 
-**Calm, clinical-grade clarity with human warmth.** A neutral base (white and warm off-white), one muted accent color (deep teal), large real photography of parents and babies in natural light, and one clean sans-serif (Inter) with generous spacing. No clip art, no pastels, no decorative shapes. Professional enough for clinicians and purchasers, approachable enough for families.
+**Calm, clinical-grade clarity with human warmth.** A neutral base (white and warm off-white), one muted accent color (deep teal), large real photography of parents and babies in natural light, and type copied from the Goumi Kids preemie page: Georgia at regular weight for headings and Montserrat for body text, with generous spacing. No clip art, no pastels, no decorative shapes. Professional enough for clinicians and purchasers, approachable enough for families.
 
 The homepage offers two clear paths: one for parents (`/for-parents`) and one for clinicians and purchasers (`/evidence`).
 
@@ -45,7 +45,8 @@ The earlier pastel palette (soft blue, sky, peach, pink, lavender, sage) was ret
 
 ### Font Families
 ```css
---font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+--font-body: 'Montserrat', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+--font-heading: Georgia, 'Times New Roman', serif;
 --font-mono: 'JetBrains Mono', 'SF Mono', Consolas, monospace;
 ```
 
@@ -142,14 +143,14 @@ Use sparingly. White background, 1px `--color-warm-gray-100` border, no radius, 
 
 ### Headers
 
-- H1: Inter, about 48px (scales down on phones), semibold, letter-spacing -0.02em, `--color-warm-gray-900`
-- H2: Inter, about 36px, semibold, letter-spacing -0.015em
-- H3: Inter, `--text-2xl`, semibold
-- H4: Inter, `--text-xl`, semibold
+- H1: Georgia, about 48px (scales down on phones), regular (400), line height 1.12, normal letter-spacing, `--color-warm-gray-900`
+- H2: Georgia, about 36px, regular (400)
+- H3: Georgia, `--text-2xl`, regular (400)
+- H4: Georgia, `--text-xl`, regular (400)
 
 ### Body Text
 
-- Default: Inter, `--text-base`, line height 1.7, `--color-warm-gray-600`
+- Default: Montserrat 400, `--text-base`, line height 1.7, `--color-warm-gray-600`
 - Large: `--text-lg`
 - Small: `--text-sm`
 

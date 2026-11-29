@@ -35,7 +35,7 @@ export function Paths() {
         <div className="grid md:grid-cols-2 gap-6">
           {paths.map((path) => (
             <div key={path.audience} className="border border-[var(--color-warm-gray-100)] p-8 md:p-10 flex flex-col gap-5">
-              <p className="text-xs font-semibold uppercase tracking-[0.12em] text-[var(--color-primary-deep-teal)]">
+              <p className="text-xs font-normal uppercase tracking-[0.1em] text-[var(--color-primary-deep-teal)]">
                 {path.audience}
               </p>
               <h3>{path.title}</h3>

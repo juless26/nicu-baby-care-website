@@ -26,7 +26,7 @@ export function ForParentsPage() {
     <div className="bg-white">
       <section className="bg-[var(--color-cream)] py-16 md:py-24">
         <div className="max-w-3xl mx-auto px-6 space-y-6">
-          <p className="text-xs font-semibold uppercase tracking-[0.12em] text-[var(--color-primary-deep-teal)]">
+          <p className="text-xs font-normal uppercase tracking-[0.1em] text-[var(--color-primary-deep-teal)]">
             For parents
           </p>
           <h1>Holding your baby in the NICU</h1>

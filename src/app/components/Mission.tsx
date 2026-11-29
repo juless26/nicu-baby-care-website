@@ -16,7 +16,7 @@ export function Mission() {
           </div>
 
           <div className="md:col-span-3 space-y-6">
-            <div className="text-xs font-semibold uppercase tracking-[0.12em] text-[var(--color-primary-deep-teal)]">
+            <div className="text-xs font-normal uppercase tracking-[0.1em] text-[var(--color-primary-deep-teal)]">
               Our Mission
             </div>
 

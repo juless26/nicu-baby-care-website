@@ -28,7 +28,7 @@ export function Programs() {
     <section className="py-20 md:py-24 bg-[var(--color-warm-gray-50)]">
       <div className="max-w-7xl mx-auto px-6">
         <div className="text-center max-w-3xl mx-auto mb-16">
-          <div className="text-xs font-semibold uppercase tracking-[0.12em] text-[var(--color-primary-deep-teal)] mb-4">
+          <div className="text-xs font-normal uppercase tracking-[0.1em] text-[var(--color-primary-deep-teal)] mb-4">
             What We Do
           </div>
           <h2 className="mb-6">

@@ -8,7 +8,7 @@ export function Impact() {
       <div className="max-w-7xl mx-auto px-6">
         <div className="grid md:grid-cols-2 gap-16 items-center">
           <div className="space-y-8">
-            <div className="text-xs font-semibold uppercase tracking-[0.12em] text-[var(--color-primary-deep-teal)]">
+            <div className="text-xs font-normal uppercase tracking-[0.1em] text-[var(--color-primary-deep-teal)]">
               Our Vision
             </div>
 

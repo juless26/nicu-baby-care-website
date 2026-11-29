@@ -55,7 +55,7 @@ export function EvidencePage() {
     <div className="bg-white">
       <section className="bg-[var(--color-cream)] py-16 md:py-24">
         <div className="max-w-4xl mx-auto px-6 space-y-6">
-          <p className="text-xs font-semibold uppercase tracking-[0.12em] text-[var(--color-primary-deep-teal)]">
+          <p className="text-xs font-normal uppercase tracking-[0.1em] text-[var(--color-primary-deep-teal)]">
             For clinicians and purchasers
           </p>
           <h1>Evidence &amp; safety</h1>
@@ -102,13 +102,13 @@ export function EvidencePage() {
 
           <div className="grid sm:grid-cols-2 gap-6">
             <div className="border border-[var(--color-warm-gray-100)] p-6 space-y-2">
-              <p className="text-4xl font-semibold text-[var(--color-warm-gray-900)]">171 min</p>
+              <p className="text-4xl font-normal [font-family:Georgia,serif] text-[var(--color-warm-gray-900)]">171 min</p>
               <p className="text-[var(--color-warm-gray-600)]">
                 Average hold per session with the Kangarobe (range 20 to 308 minutes). The same NICU&rsquo;s median kangaroo care session in 2022 was 75 minutes, based on quality improvement data.
               </p>
             </div>
             <div className="border border-[var(--color-warm-gray-100)] p-6 space-y-2">
-              <p className="text-4xl font-semibold text-[var(--color-warm-gray-900)]">~4 min</p>
+              <p className="text-4xl font-normal [font-family:Georgia,serif] text-[var(--color-warm-gray-900)]">~4 min</p>
               <p className="text-[var(--color-warm-gray-600)]">
                 Average time to move the baby to the parent (4.2 minutes) and back to bed (4 minutes).
               </p>

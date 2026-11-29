@@ -6,7 +6,7 @@ export function Hero() {
     <section className="bg-[var(--color-cream)]">
       <div className="max-w-7xl mx-auto px-6 py-16 md:py-24 grid md:grid-cols-12 gap-12 md:gap-16 items-center">
         <div className="md:col-span-5 space-y-8">
-          <p className="text-xs font-semibold uppercase tracking-[0.12em] text-[var(--color-primary-deep-teal)]">
+          <p className="text-xs font-normal uppercase tracking-[0.1em] text-[var(--color-primary-deep-teal)]">
             NICU Baby Care
           </p>
 
@@ -37,17 +37,17 @@ export function Hero() {
             <dl className="grid grid-cols-3 gap-6">
               <div>
                 <dt className="sr-only">US preterm births per year</dt>
-                <dd className="text-2xl font-semibold text-[var(--color-warm-gray-900)]">~375K</dd>
+                <dd className="text-2xl font-normal [font-family:Georgia,serif] text-[var(--color-warm-gray-900)]">~375K</dd>
                 <dd className="text-sm text-[var(--color-warm-gray-600)] mt-1">Preterm births a year in the US</dd>
               </div>
               <div>
                 <dt className="sr-only">Share of US babies born preterm</dt>
-                <dd className="text-2xl font-semibold text-[var(--color-warm-gray-900)]">1 in 10</dd>
+                <dd className="text-2xl font-normal [font-family:Georgia,serif] text-[var(--color-warm-gray-900)]">1 in 10</dd>
                 <dd className="text-sm text-[var(--color-warm-gray-600)] mt-1">US babies are born preterm</dd>
               </div>
               <div>
                 <dt className="sr-only">Preterm births worldwide</dt>
-                <dd className="text-2xl font-semibold text-[var(--color-warm-gray-900)]">13.4M</dd>
+                <dd className="text-2xl font-normal [font-family:Georgia,serif] text-[var(--color-warm-gray-900)]">13.4M</dd>
                 <dd className="text-sm text-[var(--color-warm-gray-600)] mt-1">Preterm births worldwide (2020)</dd>
               </div>
             </dl>
