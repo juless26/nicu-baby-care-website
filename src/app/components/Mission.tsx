@@ -3,10 +3,10 @@ import nicuCare from '../../imports/110A0283-1-900x600.jpg';
 export function Mission() {
   return (
     <section className="py-24 bg-white">
-      <div className="max-w-7xl mx-auto px-6">
+      <div className="max-w-[1440px] mx-auto px-5 lg:px-[60px]">
         <div className="grid md:grid-cols-5 gap-12 items-center">
           <div className="md:col-span-2">
-            <div className="aspect-square rounded-2xl overflow-hidden">
+            <div className="aspect-square overflow-hidden">
               <img
                 src={nicuCare}
                 alt="Healthcare professional caring for baby in NICU with medical equipment"
@@ -16,7 +16,7 @@ export function Mission() {
           </div>
 
           <div className="md:col-span-3 space-y-6">
-            <div className="inline-block px-4 py-1 bg-[var(--color-sage)]/30 text-[var(--color-primary-deep-teal)] rounded-full text-sm">
+            <div className="text-xs font-normal uppercase tracking-[0.1em] text-[var(--color-primary-deep-teal)]">
               Our Mission
             </div>
 

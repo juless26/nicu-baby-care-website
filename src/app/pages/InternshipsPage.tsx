@@ -6,8 +6,8 @@ export function InternshipsPage() {
   return (
     <div className="pt-24 pb-16">
       {/* Hero Section */}
-      <section className="bg-gradient-to-br from-[var(--color-primary-deep-teal)] to-[var(--color-primary-soft-blue)] text-white py-20">
-        <div className="max-w-7xl mx-auto px-6">
+      <section className="bg-gradient-to-br from-[var(--color-primary-deep-teal)] to-[var(--color-primary-deep-teal)] text-white py-20">
+        <div className="max-w-[1440px] mx-auto px-5 lg:px-[60px]">
           <div className="max-w-3xl">
             <h1 className="mb-6 text-white">Internship Opportunities</h1>
             <p className="text-xl text-white/90 leading-relaxed">
@@ -19,7 +19,7 @@ export function InternshipsPage() {
 
       {/* Why Intern */}
       <section className="py-20 bg-white">
-        <div className="max-w-7xl mx-auto px-6">
+        <div className="max-w-[1440px] mx-auto px-5 lg:px-[60px]">
           <div className="text-center mb-16">
             <h2 className="mb-4">Why Intern With Us?</h2>
             <p className="text-lg text-[var(--color-warm-gray-600)] max-w-2xl mx-auto">
@@ -29,8 +29,8 @@ export function InternshipsPage() {
 
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
             <div className="text-center space-y-4">
-              <div className="w-16 h-16 mx-auto rounded-full bg-[var(--color-soft-pink)]/20 flex items-center justify-center">
-                <Heart className="w-8 h-8 text-[var(--color-soft-pink)]" />
+              <div className="w-16 h-16 mx-auto rounded-full bg-[var(--color-primary-deep-teal)]/20 flex items-center justify-center">
+                <Heart className="w-8 h-8 text-[var(--color-primary-deep-teal)]" />
               </div>
               <h3>Meaningful Work</h3>
               <p className="text-[var(--color-warm-gray-600)]">
@@ -39,7 +39,7 @@ export function InternshipsPage() {
             </div>
 
             <div className="text-center space-y-4">
-              <div className="w-16 h-16 mx-auto rounded-full bg-[var(--color-warm-peach)]/30 flex items-center justify-center">
+              <div className="w-16 h-16 mx-auto rounded-full bg-[var(--color-primary-tint)]/30 flex items-center justify-center">
                 <Lightbulb className="w-8 h-8 text-[var(--color-primary-deep-teal)]" />
               </div>
               <h3>Learn & Grow</h3>
@@ -49,7 +49,7 @@ export function InternshipsPage() {
             </div>
 
             <div className="text-center space-y-4">
-              <div className="w-16 h-16 mx-auto rounded-full bg-[var(--color-sage)]/40 flex items-center justify-center">
+              <div className="w-16 h-16 mx-auto rounded-full bg-[var(--color-primary-tint)]/40 flex items-center justify-center">
                 <Users className="w-8 h-8 text-[var(--color-primary-deep-teal)]" />
               </div>
               <h3>Network</h3>
@@ -59,7 +59,7 @@ export function InternshipsPage() {
             </div>
 
             <div className="text-center space-y-4">
-              <div className="w-16 h-16 mx-auto rounded-full bg-[var(--color-soft-lavender)]/40 flex items-center justify-center">
+              <div className="w-16 h-16 mx-auto rounded-full bg-[var(--color-primary-tint)]/40 flex items-center justify-center">
                 <Briefcase className="w-8 h-8 text-[var(--color-primary-deep-teal)]" />
               </div>
               <h3>Build Experience</h3>
@@ -73,7 +73,7 @@ export function InternshipsPage() {
 
       {/* Potential Areas */}
       <section className="py-20 bg-[var(--color-warm-gray-50)]">
-        <div className="max-w-7xl mx-auto px-6">
+        <div className="max-w-[1440px] mx-auto px-5 lg:px-[60px]">
           <div className="text-center mb-12">
             <h2 className="mb-4">Internship Areas</h2>
             <p className="text-lg text-[var(--color-warm-gray-600)]">
@@ -115,12 +115,12 @@ export function InternshipsPage() {
 
       {/* Requirements */}
       <section className="py-20 bg-white">
-        <div className="max-w-4xl mx-auto px-6">
+        <div className="max-w-4xl mx-auto px-5 lg:px-[60px]">
           <h2 className="mb-8 text-center">What We're Looking For</h2>
 
           <div className="space-y-4 mb-12">
             <div className="flex gap-4 items-start">
-              <div className="flex-shrink-0 w-8 h-8 rounded-full bg-[var(--color-primary-soft-blue)]/10 flex items-center justify-center mt-1">
+              <div className="flex-shrink-0 w-8 h-8 rounded-full bg-[var(--color-primary-deep-teal)]/10 flex items-center justify-center mt-1">
                 ✓
               </div>
               <p className="text-[var(--color-warm-gray-600)]">
@@ -129,7 +129,7 @@ export function InternshipsPage() {
             </div>
 
             <div className="flex gap-4 items-start">
-              <div className="flex-shrink-0 w-8 h-8 rounded-full bg-[var(--color-primary-soft-blue)]/10 flex items-center justify-center mt-1">
+              <div className="flex-shrink-0 w-8 h-8 rounded-full bg-[var(--color-primary-deep-teal)]/10 flex items-center justify-center mt-1">
                 ✓
               </div>
               <p className="text-[var(--color-warm-gray-600)]">
@@ -138,7 +138,7 @@ export function InternshipsPage() {
             </div>
 
             <div className="flex gap-4 items-start">
-              <div className="flex-shrink-0 w-8 h-8 rounded-full bg-[var(--color-primary-soft-blue)]/10 flex items-center justify-center mt-1">
+              <div className="flex-shrink-0 w-8 h-8 rounded-full bg-[var(--color-primary-deep-teal)]/10 flex items-center justify-center mt-1">
                 ✓
               </div>
               <p className="text-[var(--color-warm-gray-600)]">
@@ -147,7 +147,7 @@ export function InternshipsPage() {
             </div>
 
             <div className="flex gap-4 items-start">
-              <div className="flex-shrink-0 w-8 h-8 rounded-full bg-[var(--color-primary-soft-blue)]/10 flex items-center justify-center mt-1">
+              <div className="flex-shrink-0 w-8 h-8 rounded-full bg-[var(--color-primary-deep-teal)]/10 flex items-center justify-center mt-1">
                 ✓
               </div>
               <p className="text-[var(--color-warm-gray-600)]">
@@ -156,7 +156,7 @@ export function InternshipsPage() {
             </div>
 
             <div className="flex gap-4 items-start">
-              <div className="flex-shrink-0 w-8 h-8 rounded-full bg-[var(--color-primary-soft-blue)]/10 flex items-center justify-center mt-1">
+              <div className="flex-shrink-0 w-8 h-8 rounded-full bg-[var(--color-primary-deep-teal)]/10 flex items-center justify-center mt-1">
                 ✓
               </div>
               <p className="text-[var(--color-warm-gray-600)]">

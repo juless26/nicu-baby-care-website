@@ -5,8 +5,8 @@ export function AboutPage() {
   return (
     <div className="pt-24 pb-16">
       {/* Hero Section */}
-      <section className="bg-gradient-to-br from-[var(--color-primary-deep-teal)] to-[var(--color-primary-soft-blue)] text-white py-20">
-        <div className="max-w-7xl mx-auto px-6">
+      <section className="bg-gradient-to-br from-[var(--color-primary-deep-teal)] to-[var(--color-primary-deep-teal)] text-white py-20">
+        <div className="max-w-[1440px] mx-auto px-5 lg:px-[60px]">
           <div className="max-w-3xl">
             <h1 className="mb-6 text-white">About NICU Baby Care</h1>
             <p className="text-xl text-white/90 leading-relaxed">
@@ -18,12 +18,12 @@ export function AboutPage() {
 
       {/* Mission & Vision */}
       <section className="py-20 bg-white">
-        <div className="max-w-7xl mx-auto px-6">
+        <div className="max-w-[1440px] mx-auto px-5 lg:px-[60px]">
           <div className="grid md:grid-cols-2 gap-16">
             <div className="space-y-6">
               <div className="flex items-center gap-3">
-                <div className="w-12 h-12 rounded-lg bg-[var(--color-primary-soft-blue)]/10 flex items-center justify-center">
-                  <Target className="w-6 h-6 text-[var(--color-primary-soft-blue)]" />
+                <div className="w-12 h-12 rounded-lg bg-[var(--color-primary-deep-teal)]/10 flex items-center justify-center">
+                  <Target className="w-6 h-6 text-[var(--color-primary-deep-teal)]" />
                 </div>
                 <h2>Our Mission</h2>
               </div>
@@ -34,7 +34,7 @@ export function AboutPage() {
 
             <div className="space-y-6">
               <div className="flex items-center gap-3">
-                <div className="w-12 h-12 rounded-lg bg-[var(--color-warm-peach)]/30 flex items-center justify-center">
+                <div className="w-12 h-12 rounded-lg bg-[var(--color-primary-tint)]/30 flex items-center justify-center">
                   <Eye className="w-6 h-6 text-[var(--color-primary-deep-teal)]" />
                 </div>
                 <h2>Our Vision</h2>
@@ -49,7 +49,7 @@ export function AboutPage() {
 
       {/* Our Story */}
       <section className="py-20 bg-[var(--color-warm-gray-50)]">
-        <div className="max-w-7xl mx-auto px-6">
+        <div className="max-w-[1440px] mx-auto px-5 lg:px-[60px]">
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div>
               <h2 className="mb-6">Our Story</h2>
@@ -78,7 +78,7 @@ export function AboutPage() {
 
       {/* Values */}
       <section className="py-20 bg-white">
-        <div className="max-w-7xl mx-auto px-6">
+        <div className="max-w-[1440px] mx-auto px-5 lg:px-[60px]">
           <div className="text-center mb-16">
             <h2 className="mb-4">Our Values</h2>
             <p className="text-lg text-[var(--color-warm-gray-600)] max-w-2xl mx-auto">
@@ -88,8 +88,8 @@ export function AboutPage() {
 
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
             <div className="text-center space-y-4">
-              <div className="w-16 h-16 mx-auto rounded-full bg-[var(--color-soft-pink)]/20 flex items-center justify-center">
-                <Heart className="w-8 h-8 text-[var(--color-soft-pink)]" />
+              <div className="w-16 h-16 mx-auto rounded-full bg-[var(--color-primary-deep-teal)]/20 flex items-center justify-center">
+                <Heart className="w-8 h-8 text-[var(--color-primary-deep-teal)]" />
               </div>
               <h3>Compassion</h3>
               <p className="text-[var(--color-warm-gray-600)]">
@@ -98,7 +98,7 @@ export function AboutPage() {
             </div>
 
             <div className="text-center space-y-4">
-              <div className="w-16 h-16 mx-auto rounded-full bg-[var(--color-warm-peach)]/30 flex items-center justify-center">
+              <div className="w-16 h-16 mx-auto rounded-full bg-[var(--color-primary-tint)]/30 flex items-center justify-center">
                 <Target className="w-8 h-8 text-[var(--color-primary-deep-teal)]" />
               </div>
               <h3>Innovation</h3>
@@ -108,7 +108,7 @@ export function AboutPage() {
             </div>
 
             <div className="text-center space-y-4">
-              <div className="w-16 h-16 mx-auto rounded-full bg-[var(--color-sage)]/40 flex items-center justify-center">
+              <div className="w-16 h-16 mx-auto rounded-full bg-[var(--color-primary-tint)]/40 flex items-center justify-center">
                 <Users className="w-8 h-8 text-[var(--color-primary-deep-teal)]" />
               </div>
               <h3>Collaboration</h3>
@@ -118,7 +118,7 @@ export function AboutPage() {
             </div>
 
             <div className="text-center space-y-4">
-              <div className="w-16 h-16 mx-auto rounded-full bg-[var(--color-soft-lavender)]/40 flex items-center justify-center">
+              <div className="w-16 h-16 mx-auto rounded-full bg-[var(--color-primary-tint)]/40 flex items-center justify-center">
                 <Eye className="w-8 h-8 text-[var(--color-primary-deep-teal)]" />
               </div>
               <h3>Transparency</h3>
