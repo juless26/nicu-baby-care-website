@@ -278,7 +278,7 @@ export function ForParentsPage() {
           <p className="text-lg text-[var(--color-warm-gray-600)] max-w-3xl">
             Practical, cited information for holding and comforting your baby. Choose a topic below.
           </p>
-          <div role="tablist" aria-label="Family resource topics" className="flex gap-1 overflow-x-auto pt-6 -mb-px">
+          <div role="tablist" aria-label="Family resource topics" className="flex items-stretch gap-1.5 overflow-x-auto pt-6">
             {resourceTabs.map((t, i) => {
               const selected = i === active;
               return (
@@ -293,10 +293,10 @@ export function ForParentsPage() {
                   tabIndex={selected ? 0 : -1}
                   onClick={() => setActive(i)}
                   onKeyDown={onKey}
-                  className={`shrink-0 px-5 py-3 text-sm md:text-base rounded-t-lg border border-b-0 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-primary-deep-teal)] ${
+                  className={`flex-1 md:flex-none text-left md:whitespace-nowrap px-4 md:px-5 py-3 text-sm md:text-base leading-snug rounded-t-lg border border-b-0 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-[var(--color-primary-deep-teal)] ${
                     selected
-                      ? 'bg-white border-[var(--color-warm-gray-100)] text-[var(--color-primary-deep-teal)] font-medium'
-                      : 'bg-[var(--color-warm-gray-50)] border-transparent text-[var(--color-warm-gray-600)] hover:text-[var(--color-primary-deep-teal)]'
+                      ? 'bg-[var(--color-primary-deep-teal)] border-[var(--color-primary-deep-teal)] text-white font-medium'
+                      : 'bg-[#E8E5DF] border-[#8F897F] text-[#3F3B37] hover:bg-[#DCD8D0] hover:text-[var(--color-primary-deep-teal)]'
                   }`}
                 >
                   {t.label}
@@ -315,7 +315,7 @@ export function ForParentsPage() {
           aria-labelledby={`tab-${t.id}`}
           hidden={i !== active}
           tabIndex={0}
-          className="border-t border-[var(--color-warm-gray-100)] focus-visible:outline-none"
+          className="border-t-4 border-[var(--color-primary-deep-teal)] focus-visible:outline-none"
         >
           {i === active && t.panel()}
         </div>
