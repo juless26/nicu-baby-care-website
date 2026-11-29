@@ -23,7 +23,7 @@ export function Header() {
         <div className="flex items-center justify-between">
           <Link to="/" className="flex items-center gap-3" onClick={close}>
             <img src={logoMark} alt="" aria-hidden="true" className="h-12 w-auto" />
-            <span className="text-xl text-[var(--color-warm-gray-900)] [font-family:Georgia,serif]">NICU Baby Care</span>
+            <span className="text-xl text-[var(--color-primary-deep-teal)] [font-family:Georgia,serif]">NICU Baby Care</span>
           </Link>
 
           <nav className="hidden md:flex items-center gap-8" aria-label="Main">
