@@ -40,7 +40,7 @@ export function Header() {
                 <ul className="min-w-56 bg-white border border-[var(--color-warm-gray-100)] shadow-lg py-2">
                   {products.map((p) => (
                     <li key={p.slug}>
-                      <Link to={p.to} className="block px-5 py-2 text-[var(--color-warm-gray-600)] hover:bg-[var(--color-warm-gray-50)] hover:text-[var(--color-primary-deep-teal)]">{p.name}&trade;</Link>
+                      <Link to={p.to} className="block px-5 py-2 text-[var(--color-warm-gray-600)] hover:bg-[var(--color-warm-gray-50)] hover:text-[var(--color-primary-deep-teal)]">{p.name}{p.trademark && <>&trade;</>}</Link>
                     </li>
                   ))}
                   <li className="border-t border-[var(--color-warm-gray-100)] mt-2 pt-2">
@@ -71,7 +71,7 @@ export function Header() {
           <nav className="md:hidden mt-4 py-4 border-t border-[var(--color-warm-gray-100)] flex flex-col gap-4" aria-label="Main">
             <Link to="/products" className={linkClass} onClick={close}>Products</Link>
             {showProductMenu && products.map((p) => (
-              <Link key={p.slug} to={p.to} className={`${linkClass} pl-4 text-sm`} onClick={close}>{p.name}&trade;</Link>
+              <Link key={p.slug} to={p.to} className={`${linkClass} pl-4 text-sm`} onClick={close}>{p.name}{p.trademark && <>&trade;</>}</Link>
             ))}
             {navLinks.map((l) => (
               <Link key={l.to} to={l.to} className={linkClass} onClick={close}>{l.label}</Link>
