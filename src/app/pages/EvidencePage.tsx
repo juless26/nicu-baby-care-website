@@ -182,8 +182,13 @@ export function EvidencePage() {
       <section className="py-16 md:py-20 bg-[var(--color-warm-gray-50)]">
         <div className="max-w-4xl mx-auto px-5 lg:px-[60px] space-y-6">
           <h2>Disclosures</h2>
+          <h3 className="pt-2">The inventors</h3>
+          <ul className="grid sm:grid-cols-2 gap-4">
+            <li className="border-t border-[var(--color-warm-gray-100)] pt-4 [font-family:Georgia,serif] text-xl text-[#484747]">Ruth Ann Crystal, MD</li>
+            <li className="border-t border-[var(--color-warm-gray-100)] pt-4 [font-family:Georgia,serif] text-xl text-[#484747]">Jules Sherman, MS, MFA</li>
+          </ul>
           <p className="text-[var(--color-warm-gray-600)]">
-            Ruth Ann Crystal and Jules Sherman, two of the study&rsquo;s authors, are the inventors of the Kangarobe. The Kangarobe is made by Gold Health, LLC (Palo Alto, CA) and is covered by U.S. Patent No. 11,819,142.
+            Ruth Ann Crystal, MD, and Jules Sherman, MS, MFA, two of the study&rsquo;s authors, are the inventors of the Kangarobe. The Kangarobe is made by Gold Health, LLC (Palo Alto, CA) and is covered by U.S. Patent No. 11,819,142.
           </p>
           <h3 className="pt-4">Citation</h3>
           <p className="text-[var(--color-warm-gray-600)]">
