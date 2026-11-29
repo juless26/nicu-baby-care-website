@@ -1,4 +1,6 @@
 import { BrowserRouter, Routes, Route } from 'react-router';
+import { ProductsPage } from './pages/ProductsPage';
+import { KangarobePage } from './pages/KangarobePage';
 import { Header } from './components/Header';
 import { Footer } from './components/Footer';
 import { HomePage } from './pages/HomePage';
@@ -20,6 +22,8 @@ export default function App() {
         <main className="pt-16">
           <Routes>
             <Route path="/" element={<HomePage />} />
+            <Route path="/products" element={<ProductsPage />} />
+            <Route path="/products/kangarobe" element={<KangarobePage />} />
             <Route path="/about" element={<AboutPage />} />
             <Route path="/for-parents" element={<ForParentsPage />} />
             <Route path="/evidence" element={<EvidencePage />} />
