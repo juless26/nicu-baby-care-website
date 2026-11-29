@@ -1,5 +1,4 @@
-// Hosted in the NICU Baby Care Dropbox. Replace with a file in src/imports once uploaded.
-const missionPhoto = 'https://www.dropbox.com/scl/fi/km1njpmdpytm6y3zrbgdq/premature-baby-in-nicu-545701274-5946e5b85f9b58d58a54e7a2.jpg?rlkey=u2z8gal8rk8my2heoo8p7lctx&raw=1';
+import missionPhoto from '../../imports/mission-premature-baby.jpg';
 
 export function Mission() {
   return (
