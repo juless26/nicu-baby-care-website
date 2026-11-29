@@ -34,6 +34,10 @@ export function Mission() {
               </p>
 
               <p>
+                The Kangarobe&trade; is the first product we support. It won&rsquo;t be the last: we plan to support more innovations for NICU babies and their families over time.
+              </p>
+
+              <p>
                 From advanced monitoring systems to comfort-enhancing technologies, every product we support is designed with one goal in mind: giving NICU babies and their families hope for a healthier tomorrow.
               </p>
             </div>

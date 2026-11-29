@@ -60,7 +60,7 @@ export function EvidencePage() {
           </p>
           <h1>Evidence &amp; safety</h1>
           <p className="text-lg text-[var(--color-warm-gray-600)] max-w-2xl">
-            The Kangarobe&trade; was evaluated in a feasibility study in a Level IV NICU and published in the peer-reviewed journal <em>Children</em> in November 2024. This page summarizes what the study found, including its limits.
+            The Kangarobe&trade; was evaluated in a feasibility study in a Level IV NICU and published in the peer-reviewed journal <em>Children</em> in November 2024. This page summarizes what the study found, including its limits. The Kangarobe is the first product NICU Baby Care supports; evidence for future products will be added here as it becomes available.
           </p>
           <a
             href={STUDY_URL}
