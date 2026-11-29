@@ -1,163 +1,99 @@
-import { Button } from '../components/Button';
-import { Heart, DollarSign, TrendingUp, Users, TestTube, Building2, BookOpen, Globe } from 'lucide-react';
 import { Link } from 'react-router';
+
+// DONATION FORM
+// When the Zeffy (or other) donation form is ready, paste its embed link
+// between the quotes below. In Zeffy this is under the form's "Share" >
+// "Embed" options; copy only the https://... address from inside src="...".
+// While this is empty, the page shows a "coming soon" box instead of a form.
+const DONATION_FORM_EMBED_URL = '';
+
+// TAX STATUS
+// Do not say gifts are tax-deductible until the IRS has recognized the
+// organization (or a fiscal sponsor is receiving the gifts). Once that is
+// true, replace this sentence with the exact status and EIN.
+const TAX_STATUS_NOTE =
+  'We will share our tax status here before we begin accepting donations. If you need a tax receipt, please contact us before you give.';
+
+const IRS_SEARCH_URL = 'https://www.irs.gov/charities-non-profits/tax-exempt-organization-search';
+
+const otherWays = [
+  { title: 'Partner with us', text: 'Hospitals, researchers and companies can work with us on NICU products.', to: '/partner' },
+  { title: 'Internships', text: 'Students can apply to help with our work.', to: '/internships' },
+  { title: 'Get in touch', text: 'Ask about corporate gifts, sponsorship or anything else.', to: '/contact' },
+];
 
 export function DonatePage() {
   return (
-    <div className="pt-24 pb-16">
-      {/* Hero Section */}
-      <section className="bg-gradient-to-br from-[var(--color-primary-deep-teal)] to-[var(--color-primary-deep-teal)] text-white py-20">
-        <div className="max-w-[1440px] mx-auto px-5 lg:px-[60px] text-center">
-          <Heart className="w-16 h-16 mx-auto mb-6 text-[var(--color-primary-deep-teal)]" fill="currentColor" />
-          <h1 className="mb-6 text-white">Support Our Mission</h1>
-          <p className="text-xl text-white/90 leading-relaxed max-w-3xl mx-auto mb-8">
-            Your donation helps us launch life-saving innovations for NICU babies. Every contribution brings us closer to a world where every premature baby has access to the best care possible.
+    <div className="bg-white">
+      <section className="bg-[var(--color-cream)] py-16 md:py-24">
+        <div className="max-w-3xl mx-auto px-5 lg:px-[60px] space-y-6">
+          <p className="text-xs font-normal uppercase tracking-[0.1em] text-[var(--color-primary-deep-teal)]">
+            Donate
+          </p>
+          <h1>Support NICU Baby Care</h1>
+          <p className="text-lg text-[var(--color-warm-gray-600)]">
+            NICU Baby Care supports practical innovations for babies in the NICU and their families, starting with the Kangarobe&trade;. Your gift helps that work continue.
           </p>
         </div>
       </section>
 
-      {/* Donation Options */}
-      <section className="py-20 bg-white">
-        <div className="max-w-5xl mx-auto px-5 lg:px-[60px]">
-          <div className="text-center mb-16">
-            <h2 className="mb-4">Ways to Give</h2>
-            <p className="text-lg text-[var(--color-warm-gray-600)]">
-              Choose the option that works best for you
+      <section id="give" className="py-16 md:py-20 scroll-mt-24">
+        <div className="max-w-3xl mx-auto px-5 lg:px-[60px] space-y-6">
+          <h2>Make a gift</h2>
+          {DONATION_FORM_EMBED_URL ? (
+            <iframe
+              title="Donation form"
+              src={DONATION_FORM_EMBED_URL}
+              className="w-full min-h-[900px] border-0"
+              allow="payment"
+              loading="lazy"
+            />
+          ) : (
+            <div className="border border-dashed border-[var(--color-primary-deep-teal)] bg-[var(--color-warm-gray-50)] p-10 text-center space-y-4">
+              <p className="[font-family:Georgia,serif] text-2xl text-[var(--color-warm-gray-900)]">
+                Online giving is coming soon
+              </p>
+              <p className="text-[var(--color-warm-gray-600)] max-w-xl mx-auto">
+                We are setting up a secure donation form. Until it is ready, please contact us if you would like to give.
+              </p>
+              <Link
+                to="/contact"
+                className="inline-flex items-center justify-center px-6 py-3 rounded font-medium bg-[var(--color-primary-deep-teal)] text-white hover:bg-[var(--color-primary-deep-teal-hover)] transition-colors"
+              >
+                Contact us
+              </Link>
+            </div>
+          )}
+
+          <div className="border-t border-[var(--color-warm-gray-100)] pt-6 space-y-2">
+            <h3 className="text-xl">About tax deductions</h3>
+            <p className="text-sm text-[var(--color-warm-gray-600)]">{TAX_STATUS_NOTE}</p>
+            <p className="text-sm text-[var(--color-warm-gray-600)]">
+              In the U.S., gifts are tax-deductible only when they go to an organization the IRS recognizes as qualified. You can look up any organization with the{' '}
+              <a href={IRS_SEARCH_URL} target="_blank" rel="noopener noreferrer" className="underline">IRS Tax Exempt Organization Search</a>.
             </p>
-          </div>
-
-          <div className="grid md:grid-cols-3 gap-8 mb-16">
-            <div className="bg-[var(--color-warm-gray-50)] p-8 rounded-xl text-center">
-              <DollarSign className="w-12 h-12 mx-auto mb-4 text-[var(--color-primary-deep-teal)]" />
-              <h3 className="mb-3">One-Time Gift</h3>
-              <p className="text-[var(--color-warm-gray-600)] mb-6">
-                Make an immediate impact with a single donation
-              </p>
-              <Link to="/contact">
-                <Button variant="primary" className="w-full">
-                  Give Now
-                </Button>
-              </Link>
-            </div>
-
-            <div className="bg-[var(--color-primary-tint)]/20 p-8 rounded-xl text-center border-2 border-[var(--color-primary-deep-teal)]">
-              <TrendingUp className="w-12 h-12 mx-auto mb-4 text-[var(--color-primary-deep-teal)]" />
-              <h3 className="mb-3">Monthly Giving</h3>
-              <p className="text-[var(--color-warm-gray-600)] mb-6">
-                Provide sustained support with recurring donations
-              </p>
-              <Link to="/contact">
-                <Button variant="primary" className="w-full">
-                  Become a Partner
-                </Button>
-              </Link>
-            </div>
-
-            <div className="bg-[var(--color-warm-gray-50)] p-8 rounded-xl text-center">
-              <Users className="w-12 h-12 mx-auto mb-4 text-[var(--color-primary-deep-teal)]" />
-              <h3 className="mb-3">Corporate Giving</h3>
-              <p className="text-[var(--color-warm-gray-600)] mb-6">
-                Partner with us through corporate sponsorship
-              </p>
-              <Link to="/contact">
-                <Button variant="secondary" className="w-full">
-                  Learn More
-                </Button>
-              </Link>
-            </div>
+            <p className="text-xs text-[var(--color-warm-gray-600)]">
+              Source:{' '}
+              <a href="https://www.irs.gov/charities-non-profits/charitable-organizations/charitable-contribution-deductions" target="_blank" rel="noopener noreferrer" className="underline">IRS, Charitable contribution deductions</a>
+            </p>
           </div>
         </div>
       </section>
 
-      {/* Impact of Giving */}
-      <section className="py-20 bg-[var(--color-warm-gray-50)]">
-        <div className="max-w-5xl mx-auto px-5 lg:px-[60px]">
-          <div className="text-center mb-12">
-            <h2 className="mb-4">Your Impact</h2>
-            <p className="text-lg text-[var(--color-warm-gray-600)]">
-              Here's how your donation supports our work
-            </p>
-          </div>
-
-          <div className="space-y-6">
-            <div className="bg-white p-6 rounded-xl flex gap-6 items-start">
-              <div className="flex-shrink-0 w-12 h-12 rounded-full bg-[var(--color-primary-deep-teal)]/10 flex items-center justify-center">
-                <TestTube className="w-6 h-6 text-[var(--color-primary-deep-teal)]" />
-              </div>
-              <div>
-                <h4 className="mb-2">Product Development</h4>
-                <p className="text-[var(--color-warm-gray-600)]">
-                  Funding research and development of innovative NICU monitoring systems, comfort devices, and medical equipment.
-                </p>
-              </div>
-            </div>
-
-            <div className="bg-white p-6 rounded-xl flex gap-6 items-start">
-              <div className="flex-shrink-0 w-12 h-12 rounded-full bg-[var(--color-primary-deep-teal)]/10 flex items-center justify-center">
-                <Building2 className="w-6 h-6 text-[var(--color-primary-deep-teal)]" />
-              </div>
-              <div>
-                <h4 className="mb-2">Hospital Partnerships</h4>
-                <p className="text-[var(--color-warm-gray-600)]">
-                  Building relationships with NICUs worldwide to ensure innovations reach the babies who need them most.
-                </p>
-              </div>
-            </div>
-
-            <div className="bg-white p-6 rounded-xl flex gap-6 items-start">
-              <div className="flex-shrink-0 w-12 h-12 rounded-full bg-[var(--color-primary-deep-teal)]/10 flex items-center justify-center">
-                <BookOpen className="w-6 h-6 text-[var(--color-primary-deep-teal)]" />
-              </div>
-              <div>
-                <h4 className="mb-2">Family Resources</h4>
-                <p className="text-[var(--color-warm-gray-600)]">
-                  Creating educational materials and support resources for families navigating the NICU experience.
-                </p>
-              </div>
-            </div>
-
-            <div className="bg-white p-6 rounded-xl flex gap-6 items-start">
-              <div className="flex-shrink-0 w-12 h-12 rounded-full bg-[var(--color-primary-deep-teal)]/10 flex items-center justify-center">
-                <Globe className="w-6 h-6 text-[var(--color-primary-deep-teal)]" />
-              </div>
-              <div>
-                <h4 className="mb-2">Global Access</h4>
-                <p className="text-[var(--color-warm-gray-600)]">
-                  Expanding reach to underserved communities where advanced neonatal care is limited.
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Other Ways to Help */}
-      <section className="py-20 bg-white">
-        <div className="max-w-5xl mx-auto px-5 lg:px-[60px] text-center">
-          <h2 className="mb-4">Other Ways to Support</h2>
-          <p className="text-lg text-[var(--color-warm-gray-600)] mb-12 max-w-2xl mx-auto">
-            Can't donate right now? There are other meaningful ways to support NICU babies
-          </p>
-
-          <div className="grid md:grid-cols-3 gap-8">
-            <div className="p-6">
-              <h4 className="mb-3">Spread the Word</h4>
-              <p className="text-[var(--color-warm-gray-600)]">
-                Share our mission with friends, family, and on social media
-              </p>
-            </div>
-            <div className="p-6">
-              <h4 className="mb-3">Apply for Internships</h4>
-              <p className="text-[var(--color-warm-gray-600)]">
-                Join our team and contribute your skills and passion
-              </p>
-            </div>
-            <div className="p-6">
-              <h4 className="mb-3">Partner With Us</h4>
-              <p className="text-[var(--color-warm-gray-600)]">
-                Connect us with researchers, hospitals, or funding opportunities
-              </p>
-            </div>
+      <section className="py-16 md:py-20 bg-[var(--color-warm-gray-50)]">
+        <div className="max-w-5xl mx-auto px-5 lg:px-[60px] space-y-10">
+          <h2 className="max-w-3xl">Other ways to help</h2>
+          <div className="grid md:grid-cols-3 gap-6">
+            {otherWays.map((way) => (
+              <Link
+                key={way.title}
+                to={way.to}
+                className="block bg-white border border-[var(--color-warm-gray-100)] p-8 hover:border-[var(--color-primary-deep-teal)] transition-colors"
+              >
+                <h3 className="text-xl mb-2">{way.title}</h3>
+                <p className="text-[var(--color-warm-gray-600)]">{way.text}</p>
+              </Link>
+            ))}
           </div>
         </div>
       </section>
