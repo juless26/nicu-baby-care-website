@@ -62,6 +62,9 @@ export function AboutPage() {
                   He founded it with a clear purpose: to bridge the gap between innovative medical technology and the families who need it most.
                 </p>
                 <p>
+                  The Kangarobe&trade; is the first product NICU Baby Care supports, not the only one. Our mission is broader than any single product, and we plan to support more practical innovations for NICU babies, families and care teams over time.
+                </p>
+                <p>
                   Every year, about 13.4 million babies are born preterm worldwide (<a href="https://www.who.int/en/news-room/fact-sheets/detail/preterm-birth" target="_blank" rel="noopener noreferrer" className="underline">WHO</a>). These tiny fighters face significant health challenges, and the quality of care they receive in their first days, weeks, and months can make all the difference.
                 </p>
                 <p>

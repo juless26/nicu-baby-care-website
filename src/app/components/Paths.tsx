@@ -29,7 +29,7 @@ const paths = [
 
 export function Paths() {
   return (
-    <section className="py-20 md:py-24 bg-white" aria-labelledby="paths-heading">
+    <section className="pt-20 md:pt-24 pb-16 bg-white" aria-labelledby="paths-heading">
       <div className="max-w-[1440px] mx-auto px-5 lg:px-[60px]">
         <h2 id="paths-heading" className="mb-12 max-w-2xl">Information for families and care teams</h2>
         <div className="grid md:grid-cols-2 gap-6">

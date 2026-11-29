@@ -2,7 +2,7 @@ import nicuCare from '../../imports/110A0283-1-900x600.jpg';
 
 export function Mission() {
   return (
-    <section className="py-24 bg-white">
+    <section className="pt-0 pb-20 md:pb-24 bg-white">
       <div className="max-w-[1440px] mx-auto px-5 lg:px-[60px]">
         <div className="grid md:grid-cols-5 gap-12 items-center">
           <div className="md:col-span-2">
@@ -31,6 +31,10 @@ export function Mission() {
 
               <p>
                 We partner with medical researchers, engineers, and healthcare providers to develop and launch life-changing products that address the most pressing needs in neonatal intensive care units worldwide.
+              </p>
+
+              <p>
+                The Kangarobe&trade; is the first product we support. It won&rsquo;t be the last: we plan to support more innovations for NICU babies and their families over time.
               </p>
 
               <p>
