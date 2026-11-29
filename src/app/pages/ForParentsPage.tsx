@@ -85,7 +85,7 @@ const oudSections: { heading: string; points: string[]; src: Src[] }[] = [
       'Signs can include a lot of crying and fussiness, trembling, broken sleep, loose stools, vomiting, sweating or fever, and frequent yawning and sneezing.',
       'With supportive care and close follow-up, babies with NOWS can recover.',
     ],
-    src: [oudSources.aapNows],
+    src: [oudSources.aapNows, oudSources.cdc],
   },
   {
     heading: 'Your closeness is part of the care',
