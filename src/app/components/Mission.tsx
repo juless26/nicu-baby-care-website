@@ -1,16 +1,16 @@
-import nicuCare from '../../imports/110A0283-1-900x600.jpg';
+import missionPhoto from '../../imports/mission-premature-baby.jpg';
 
 export function Mission() {
   return (
     <section className="pt-0 pb-20 md:pb-24 bg-white">
       <div className="max-w-[1440px] mx-auto px-5 lg:px-[60px]">
-        <div className="grid md:grid-cols-5 gap-12 items-center">
+        <div className="grid md:grid-cols-5 gap-12 md:items-stretch">
           <div className="md:col-span-2">
-            <div className="aspect-square overflow-hidden">
+            <div className="aspect-[4/3] md:aspect-auto md:h-full md:min-h-[420px] overflow-hidden">
               <img
-                src={nicuCare}
-                alt="Healthcare professional caring for baby in NICU with medical equipment"
-                className="w-full h-full object-cover"
+                src={missionPhoto}
+                alt="A parent holding a premature baby with a feeding tube skin to skin"
+                className="w-full h-full object-cover object-[30%_60%]"
               />
             </div>
           </div>
