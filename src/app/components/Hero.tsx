@@ -1,7 +1,7 @@
 import { Button } from './Button';
 import { Heart } from 'lucide-react';
 import { Link } from 'react-router';
-import kangarooCare from '../../imports/Kangarobe1.png';
+import kangarooCare from '../../imports/kangarobe-hero.jpg';
 
 export function Hero() {
   return (
@@ -36,18 +36,24 @@ export function Hero() {
 
           <div className="grid grid-cols-3 gap-6 pt-8 border-t border-[var(--color-warm-gray-100)]">
             <div>
-              <div className="text-3xl text-[var(--color-primary-deep-teal)]">500K+</div>
-              <div className="text-sm text-[var(--color-warm-gray-600)] mt-1">Premature Births/Year in US</div>
+              <div className="text-3xl text-[var(--color-primary-deep-teal)]">~375K</div>
+              <div className="text-sm text-[var(--color-warm-gray-600)] mt-1">Preterm births a year in the US</div>
             </div>
             <div>
-              <div className="text-3xl text-[var(--color-primary-deep-teal)]">10%</div>
-              <div className="text-sm text-[var(--color-warm-gray-600)] mt-1">Of All US Births</div>
+              <div className="text-3xl text-[var(--color-primary-deep-teal)]">1 in 10</div>
+              <div className="text-sm text-[var(--color-warm-gray-600)] mt-1">US babies are born preterm</div>
             </div>
             <div>
-              <div className="text-3xl text-[var(--color-primary-deep-teal)]">15M</div>
-              <div className="text-sm text-[var(--color-warm-gray-600)] mt-1">Premature Births Worldwide</div>
+              <div className="text-3xl text-[var(--color-primary-deep-teal)]">13.4M</div>
+              <div className="text-sm text-[var(--color-warm-gray-600)] mt-1">Preterm births worldwide (2020)</div>
             </div>
           </div>
+          <p className="text-xs text-[var(--color-warm-gray-600)]">
+            Sources:{' '}
+            <a href="https://www.cdc.gov/nchs/products/databriefs/db507.htm" target="_blank" rel="noopener noreferrer" className="underline">CDC, Births in the United States, 2023</a>
+            {' · '}
+            <a href="https://www.who.int/en/news-room/fact-sheets/detail/preterm-birth" target="_blank" rel="noopener noreferrer" className="underline">WHO, Preterm birth fact sheet</a>
+          </p>
         </div>
 
         <div className="relative">

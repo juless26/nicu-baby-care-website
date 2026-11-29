@@ -1,4 +1,4 @@
-import kangarooCare from '../../imports/Kangarobe1.png';
+import kangarooCare from '../../imports/kangarobe-hero.jpg';
 import lactationSupport from '../../imports/nicu-lactation-support-callout.jpg';
 
 export function ImpactStoriesPage() {
