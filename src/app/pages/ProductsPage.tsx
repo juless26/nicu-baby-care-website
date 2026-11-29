@@ -16,7 +16,7 @@ export function ProductsPage() {
       </section>
 
       <section className="py-16 md:py-20">
-        <div className="max-w-[1440px] mx-auto px-5 lg:px-[60px] grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="max-w-[1440px] mx-auto px-5 lg:px-[60px]"><div className="grid md:grid-cols-2 gap-8 max-w-5xl">
           {products.map((p) => (
             <Link key={p.slug} to={p.to} className="group border border-[var(--color-warm-gray-100)] flex flex-col hover:border-[var(--color-primary-deep-teal)] transition-colors">
               <div className="aspect-[4/3] overflow-hidden">
@@ -41,7 +41,7 @@ export function ProductsPage() {
               Contact us <ArrowRight className="w-4 h-4" aria-hidden="true" />
             </Link>
           </div>
-        </div>
+        </div></div>
       </section>
     </div>
   );
