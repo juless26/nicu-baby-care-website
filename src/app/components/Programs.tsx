@@ -1,10 +1,11 @@
-import { Stethoscope, Lightbulb, Users, Heart } from 'lucide-react';
+import { Link } from 'react-router';
+import { ArrowRight, Stethoscope, Lightbulb, Users, Heart } from 'lucide-react';
 
-const programs = [
+const programs: { icon: typeof Stethoscope; title: string; description: string; to?: string; linkLabel?: string }[] = [
   {
     icon: Stethoscope,
-    title: 'Medical Device Innovation',
-    description: 'Supporting the development of cutting-edge monitoring and treatment devices specifically designed for premature and critically ill newborns.',
+    title: 'NICU product innovation support',
+    description: 'We support medical device and product design innovation for premature and critically ill newborns.',
   },
   {
     icon: Lightbulb,
@@ -13,8 +14,10 @@ const programs = [
   },
   {
     icon: Users,
-    title: 'Family Support Hub',
-    description: 'Providing resources and education to families navigating the challenges of having a baby in the NICU.',
+    title: 'Family Resources',
+    description: 'Cited information for NICU families on kangaroo care, what other parents experienced, and questions to ask the care team.',
+    to: '/for-parents',
+    linkLabel: 'Visit For Parents',
   },
   {
     icon: Heart,
@@ -54,6 +57,11 @@ export function Programs() {
                 <p className="text-[var(--color-warm-gray-600)] leading-relaxed">
                   {program.description}
                 </p>
+                {program.to && (
+                  <Link to={program.to} className="mt-4 inline-flex items-center gap-2 text-[var(--color-primary-deep-teal)] hover:underline underline-offset-4">
+                    {program.linkLabel} <ArrowRight className="w-4 h-4" aria-hidden="true" />
+                  </Link>
+                )}
               </div>
             );
           })}

@@ -106,7 +106,7 @@ export function InternshipsPage() {
             <div className="bg-white p-6 rounded-xl">
               <h4 className="mb-3">Family Support Resources</h4>
               <p className="text-[var(--color-warm-gray-600)]">
-                Develop educational materials, compile resources for NICU families, and help build our Family Support Hub.
+                Develop educational materials, compile resources for NICU families, and help expand our resources for families.
               </p>
             </div>
           </div>

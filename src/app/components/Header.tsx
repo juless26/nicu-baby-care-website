@@ -5,8 +5,8 @@ import { Link } from 'react-router';
 import logoMark from '../../imports/logo-mark.png';
 
 const navLinks = [
-  { to: '/for-parents', label: 'For parents' },
-  { to: '/evidence', label: 'Evidence & safety' },
+  { to: '/for-parents', label: 'For Parents' },
+  { to: '/evidence', label: 'Evidence & Safety' },
   { to: '/about', label: 'About' },
   { to: '/contact', label: 'Contact' },
 ];
