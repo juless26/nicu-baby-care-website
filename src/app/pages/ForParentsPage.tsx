@@ -199,7 +199,7 @@ function KangarooCarePanel() {
           <p className="text-sm text-[var(--color-warm-gray-600)]">
             Quotes from{' '}
             <a href={STUDY_URL} target="_blank" rel="noopener noreferrer" className="underline">McMillin et al., <em>Children</em>, 2024</a>, Table 3.{' '}
-            <Link to="/evidence" className="underline">See the full results</Link>.
+            <Link to="/products/kangarobe#results" className="underline">See the full results</Link>.
           </p>
         </div>
       </section>
