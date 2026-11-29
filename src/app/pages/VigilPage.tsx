@@ -85,7 +85,7 @@ export function VigilPage() {
         </div>
       </section>
 
-      <section className="pt-16 md:pt-20 bg-[#EBEEEF]" aria-labelledby="try-it">
+      <section className="pt-16 md:pt-20 bg-white" aria-labelledby="try-it">
         <div className="max-w-4xl mx-auto px-5 lg:px-[60px] space-y-4">
           <p className="text-xs uppercase tracking-[0.1em] text-[var(--color-primary-deep-teal)]">Try it</p>
           <h2 id="try-it">Both sides of the system</h2>

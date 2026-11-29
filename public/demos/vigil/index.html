@@ -10,7 +10,7 @@
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link rel="stylesheet" href="/demos/vigil/components.css">
 <link rel="stylesheet" href="/demos/vigil/vigil.css">
-<style>html,body{margin:0;background:transparent} .vg-protos{padding-block:1rem !important}</style>
+<style>html,body{margin:0;background:#fff} main#main{min-height:0 !important} .vg .vg-protos{padding-block:1rem 2.5rem !important;background:#fff !important}</style>
 </head>
 <body>
 <main id="main"><div class="vg" data-astro-cid-6atmjshw>
@@ -20,9 +20,16 @@
 <script>
   // Tell the NICU Baby Care page how tall the demo is, so the frame fits it.
   (function(){
-    function send(){ parent.postMessage({ vigilDemoHeight: document.documentElement.scrollHeight }, '*'); }
-    if ('ResizeObserver' in window) new ResizeObserver(send).observe(document.body);
+    function send(){
+      var sec = document.querySelector('.vg-protos');
+      var h = Math.ceil(sec ? sec.getBoundingClientRect().bottom + window.scrollY : document.body.scrollHeight) + 4;
+      parent.postMessage({ vigilDemoHeight: h }, '*');
+    }
+    if ('ResizeObserver' in window) new ResizeObserver(send).observe(document.querySelector('.vg-protos') || document.body);
     window.addEventListener('load', send);
+    window.addEventListener('resize', send);
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(send);
+    var n = 0, t = setInterval(function(){ send(); if (++n > 10) clearInterval(t); }, 300);
   })();
 </script>
 </body>
