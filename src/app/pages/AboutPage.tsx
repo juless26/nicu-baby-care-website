@@ -1,5 +1,26 @@
-import { Heart, Target, Eye, Users } from 'lucide-react';
+import { Target, Eye } from 'lucide-react';
 const rhinePhoto = 'https://cpqcc.org/files/styles/large_profile/public/W.%20Rhine.png';
+
+// Board members, as Jules provided them (2026-11-29). Titles come only from
+// the linked public profiles. Do not add anyone who has not been confirmed.
+// Photos: add only with permission, imported from src/imports.
+type BoardMember = { name: string; initials: string; role: string; bio?: string; link?: { href: string; label: string }; photo?: string };
+const board: BoardMember[] = [
+  {
+    name: 'Henry Lee, MD',
+    initials: 'HL',
+    role: 'Board member',
+    bio: 'Neonatologist. Clinical Director of UCSD Neonatology and Medical Director of the UCSD Jacobs Medical Center NICU.',
+    link: { href: 'https://www.rchsd.org/doctors/henry-lee-md/', label: "Rady Children's profile" },
+  },
+  {
+    name: 'Victor Chiang',
+    initials: 'VC',
+    role: 'Board member',
+    bio: 'Founder, Tiberius Family Office, Inc.',
+    link: { href: 'https://www.linkedin.com/in/vchiang/', label: 'LinkedIn' },
+  },
+];
 
 export function AboutPage() {
   return (
@@ -91,59 +112,36 @@ export function AboutPage() {
         </div>
       </section>
 
-      {/* Values */}
-      <section className="py-20 bg-white">
+      {board.length > 0 && (
+      <section id="board" className="py-20 bg-white scroll-mt-24" aria-labelledby="board-heading">
         <div className="max-w-[1440px] mx-auto px-5 lg:px-[60px]">
-          <div className="text-center mb-16">
-            <h2 className="mb-4">Our Values</h2>
-            <p className="text-lg text-[var(--color-warm-gray-600)] max-w-2xl mx-auto">
-              These core principles guide everything we do
-            </p>
-          </div>
-
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
-            <div className="text-center space-y-4">
-              <div className="w-16 h-16 mx-auto rounded-full bg-[var(--color-primary-deep-teal)]/20 flex items-center justify-center">
-                <Heart className="w-8 h-8 text-[var(--color-primary-deep-teal)]" />
-              </div>
-              <h3>Compassion</h3>
-              <p className="text-[var(--color-warm-gray-600)]">
-                We approach every decision with empathy for the families and babies we serve
-              </p>
-            </div>
-
-            <div className="text-center space-y-4">
-              <div className="w-16 h-16 mx-auto rounded-full bg-[var(--color-primary-tint)]/30 flex items-center justify-center">
-                <Target className="w-8 h-8 text-[var(--color-primary-deep-teal)]" />
-              </div>
-              <h3>Innovation</h3>
-              <p className="text-[var(--color-warm-gray-600)]">
-                We seek out and support breakthrough technologies that push boundaries
-              </p>
-            </div>
-
-            <div className="text-center space-y-4">
-              <div className="w-16 h-16 mx-auto rounded-full bg-[var(--color-primary-tint)]/40 flex items-center justify-center">
-                <Users className="w-8 h-8 text-[var(--color-primary-deep-teal)]" />
-              </div>
-              <h3>Collaboration</h3>
-              <p className="text-[var(--color-warm-gray-600)]">
-                We partner with researchers, hospitals, and families to create real solutions
-              </p>
-            </div>
-
-            <div className="text-center space-y-4">
-              <div className="w-16 h-16 mx-auto rounded-full bg-[var(--color-primary-tint)]/40 flex items-center justify-center">
-                <Eye className="w-8 h-8 text-[var(--color-primary-deep-teal)]" />
-              </div>
-              <h3>Transparency</h3>
-              <p className="text-[var(--color-warm-gray-600)]">
-                We operate with honesty and accountability to our supporters
-              </p>
-            </div>
-          </div>
+          <h2 id="board-heading" className="mb-12">Our Board</h2>
+          <ul className="grid md:grid-cols-2 gap-10 max-w-5xl">
+            {board.map((m, i) => (
+              <li key={m.name + i} className="flex gap-5 border-t border-[var(--color-warm-gray-100)] pt-6">
+                {m.photo ? (
+                  <img src={m.photo} alt="" className="w-20 h-20 rounded-full object-cover shrink-0" />
+                ) : (
+                  <div className="w-20 h-20 rounded-full bg-[var(--color-primary-deep-teal)] text-white flex items-center justify-center text-xl shrink-0 [font-family:Georgia,serif]" aria-hidden="true">
+                    {m.initials}
+                  </div>
+                )}
+                <div>
+                  <h3 className="text-xl">{m.name}</h3>
+                  <p className="text-[var(--color-primary-deep-teal)] text-sm uppercase tracking-[0.08em] mt-1">{m.role}</p>
+                  {m.bio && <p className="text-[var(--color-warm-gray-600)] mt-3">{m.bio}</p>}
+                  {m.link && (
+                    <a href={m.link.href} target="_blank" rel="noopener noreferrer" className="inline-block mt-3 text-sm text-[var(--color-primary-deep-teal)] underline underline-offset-4">
+                      {m.link.label}
+                    </a>
+                  )}
+                </div>
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
+      )}
     </div>
   );
 }
