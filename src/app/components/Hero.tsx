@@ -4,7 +4,7 @@ import kangarooCare from '../../imports/kangarobe-hero.jpg';
 export function Hero() {
   return (
     <section className="bg-[var(--color-cream)]">
-      <div className="max-w-7xl mx-auto px-6 py-16 md:py-24 grid md:grid-cols-12 gap-12 md:gap-16 items-center">
+      <div className="max-w-[1440px] mx-auto px-5 lg:px-[60px] py-16 md:py-24 grid md:grid-cols-12 gap-12 md:gap-16 items-center">
         <div className="md:col-span-5 space-y-8">
           <p className="text-xs font-normal uppercase tracking-[0.1em] text-[var(--color-primary-deep-teal)]">
             NICU Baby Care

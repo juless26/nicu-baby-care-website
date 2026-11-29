@@ -4,7 +4,7 @@ import { Link } from 'react-router';
 export function Footer() {
   return (
     <footer className="bg-[var(--color-warm-gray-900)] text-white py-16">
-      <div className="max-w-7xl mx-auto px-6">
+      <div className="max-w-[1440px] mx-auto px-5 lg:px-[60px]">
         <div className="grid md:grid-cols-4 gap-12 mb-12">
           <div className="md:col-span-2">
             <div className="flex items-center gap-2 mb-4">

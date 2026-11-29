@@ -5,7 +5,7 @@ import nicuBasics from '../../imports/NICU-Basics-722x406.jpg';
 export function Impact() {
   return (
     <section className="py-24 bg-white">
-      <div className="max-w-7xl mx-auto px-6">
+      <div className="max-w-[1440px] mx-auto px-5 lg:px-[60px]">
         <div className="grid md:grid-cols-2 gap-16 items-center">
           <div className="space-y-8">
             <div className="text-xs font-normal uppercase tracking-[0.1em] text-[var(--color-primary-deep-teal)]">

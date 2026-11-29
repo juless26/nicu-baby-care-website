@@ -6,7 +6,7 @@ export function AboutPage() {
     <div className="pt-24 pb-16">
       {/* Hero Section */}
       <section className="bg-gradient-to-br from-[var(--color-primary-deep-teal)] to-[var(--color-primary-deep-teal)] text-white py-20">
-        <div className="max-w-7xl mx-auto px-6">
+        <div className="max-w-[1440px] mx-auto px-5 lg:px-[60px]">
           <div className="max-w-3xl">
             <h1 className="mb-6 text-white">About NICU Baby Care</h1>
             <p className="text-xl text-white/90 leading-relaxed">
@@ -18,7 +18,7 @@ export function AboutPage() {
 
       {/* Mission & Vision */}
       <section className="py-20 bg-white">
-        <div className="max-w-7xl mx-auto px-6">
+        <div className="max-w-[1440px] mx-auto px-5 lg:px-[60px]">
           <div className="grid md:grid-cols-2 gap-16">
             <div className="space-y-6">
               <div className="flex items-center gap-3">
@@ -49,7 +49,7 @@ export function AboutPage() {
 
       {/* Our Story */}
       <section className="py-20 bg-[var(--color-warm-gray-50)]">
-        <div className="max-w-7xl mx-auto px-6">
+        <div className="max-w-[1440px] mx-auto px-5 lg:px-[60px]">
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div>
               <h2 className="mb-6">Our Story</h2>
@@ -78,7 +78,7 @@ export function AboutPage() {
 
       {/* Values */}
       <section className="py-20 bg-white">
-        <div className="max-w-7xl mx-auto px-6">
+        <div className="max-w-[1440px] mx-auto px-5 lg:px-[60px]">
           <div className="text-center mb-16">
             <h2 className="mb-4">Our Values</h2>
             <p className="text-lg text-[var(--color-warm-gray-600)] max-w-2xl mx-auto">

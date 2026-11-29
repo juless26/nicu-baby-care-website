@@ -30,7 +30,7 @@ const paths = [
 export function Paths() {
   return (
     <section className="py-20 md:py-24 bg-white" aria-labelledby="paths-heading">
-      <div className="max-w-7xl mx-auto px-6">
+      <div className="max-w-[1440px] mx-auto px-5 lg:px-[60px]">
         <h2 id="paths-heading" className="mb-12 max-w-2xl">Where would you like to start?</h2>
         <div className="grid md:grid-cols-2 gap-6">
           {paths.map((path) => (

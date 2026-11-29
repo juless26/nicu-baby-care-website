@@ -29,7 +29,7 @@ export function ContactPage() {
     <div className="pt-24 pb-16">
       {/* Hero Section */}
       <section className="bg-gradient-to-br from-[var(--color-primary-deep-teal)] to-[var(--color-primary-deep-teal)] text-white py-20">
-        <div className="max-w-7xl mx-auto px-6 text-center">
+        <div className="max-w-[1440px] mx-auto px-5 lg:px-[60px] text-center">
           <h1 className="mb-6 text-white">Get in Touch</h1>
           <p className="text-xl text-white/90 leading-relaxed max-w-3xl mx-auto">
             Whether you want to partner with us, apply for an internship, or learn more about our mission, we'd love to hear from you.
@@ -39,7 +39,7 @@ export function ContactPage() {
 
       {/* Contact Form & Info */}
       <section className="py-20 bg-white">
-        <div className="max-w-7xl mx-auto px-6">
+        <div className="max-w-[1440px] mx-auto px-5 lg:px-[60px]">
           <div className="grid md:grid-cols-5 gap-12">
             {/* Contact Information */}
             <div className="md:col-span-2 space-y-8">

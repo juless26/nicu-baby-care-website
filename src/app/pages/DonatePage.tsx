@@ -7,7 +7,7 @@ export function DonatePage() {
     <div className="pt-24 pb-16">
       {/* Hero Section */}
       <section className="bg-gradient-to-br from-[var(--color-primary-deep-teal)] to-[var(--color-primary-deep-teal)] text-white py-20">
-        <div className="max-w-7xl mx-auto px-6 text-center">
+        <div className="max-w-[1440px] mx-auto px-5 lg:px-[60px] text-center">
           <Heart className="w-16 h-16 mx-auto mb-6 text-[var(--color-primary-deep-teal)]" fill="currentColor" />
           <h1 className="mb-6 text-white">Support Our Mission</h1>
           <p className="text-xl text-white/90 leading-relaxed max-w-3xl mx-auto mb-8">
@@ -18,7 +18,7 @@ export function DonatePage() {
 
       {/* Donation Options */}
       <section className="py-20 bg-white">
-        <div className="max-w-5xl mx-auto px-6">
+        <div className="max-w-5xl mx-auto px-5 lg:px-[60px]">
           <div className="text-center mb-16">
             <h2 className="mb-4">Ways to Give</h2>
             <p className="text-lg text-[var(--color-warm-gray-600)]">
@@ -71,7 +71,7 @@ export function DonatePage() {
 
       {/* Impact of Giving */}
       <section className="py-20 bg-[var(--color-warm-gray-50)]">
-        <div className="max-w-5xl mx-auto px-6">
+        <div className="max-w-5xl mx-auto px-5 lg:px-[60px]">
           <div className="text-center mb-12">
             <h2 className="mb-4">Your Impact</h2>
             <p className="text-lg text-[var(--color-warm-gray-600)]">
@@ -133,7 +133,7 @@ export function DonatePage() {
 
       {/* Other Ways to Help */}
       <section className="py-20 bg-white">
-        <div className="max-w-5xl mx-auto px-6 text-center">
+        <div className="max-w-5xl mx-auto px-5 lg:px-[60px] text-center">
           <h2 className="mb-4">Other Ways to Support</h2>
           <p className="text-lg text-[var(--color-warm-gray-600)] mb-12 max-w-2xl mx-auto">
             Can't donate right now? There are other meaningful ways to support NICU babies

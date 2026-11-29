@@ -7,7 +7,7 @@ export function InternshipsPage() {
     <div className="pt-24 pb-16">
       {/* Hero Section */}
       <section className="bg-gradient-to-br from-[var(--color-primary-deep-teal)] to-[var(--color-primary-deep-teal)] text-white py-20">
-        <div className="max-w-7xl mx-auto px-6">
+        <div className="max-w-[1440px] mx-auto px-5 lg:px-[60px]">
           <div className="max-w-3xl">
             <h1 className="mb-6 text-white">Internship Opportunities</h1>
             <p className="text-xl text-white/90 leading-relaxed">
@@ -19,7 +19,7 @@ export function InternshipsPage() {
 
       {/* Why Intern */}
       <section className="py-20 bg-white">
-        <div className="max-w-7xl mx-auto px-6">
+        <div className="max-w-[1440px] mx-auto px-5 lg:px-[60px]">
           <div className="text-center mb-16">
             <h2 className="mb-4">Why Intern With Us?</h2>
             <p className="text-lg text-[var(--color-warm-gray-600)] max-w-2xl mx-auto">
@@ -73,7 +73,7 @@ export function InternshipsPage() {
 
       {/* Potential Areas */}
       <section className="py-20 bg-[var(--color-warm-gray-50)]">
-        <div className="max-w-7xl mx-auto px-6">
+        <div className="max-w-[1440px] mx-auto px-5 lg:px-[60px]">
           <div className="text-center mb-12">
             <h2 className="mb-4">Internship Areas</h2>
             <p className="text-lg text-[var(--color-warm-gray-600)]">
@@ -115,7 +115,7 @@ export function InternshipsPage() {
 
       {/* Requirements */}
       <section className="py-20 bg-white">
-        <div className="max-w-4xl mx-auto px-6">
+        <div className="max-w-4xl mx-auto px-5 lg:px-[60px]">
           <h2 className="mb-8 text-center">What We're Looking For</h2>
 
           <div className="space-y-4 mb-12">

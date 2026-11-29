@@ -54,7 +54,7 @@ export function EvidencePage() {
   return (
     <div className="bg-white">
       <section className="bg-[var(--color-cream)] py-16 md:py-24">
-        <div className="max-w-4xl mx-auto px-6 space-y-6">
+        <div className="max-w-4xl mx-auto px-5 lg:px-[60px] space-y-6">
           <p className="text-xs font-normal uppercase tracking-[0.1em] text-[var(--color-primary-deep-teal)]">
             For clinicians and purchasers
           </p>
@@ -74,7 +74,7 @@ export function EvidencePage() {
       </section>
 
       <section className="py-16 md:py-20">
-        <div className="max-w-4xl mx-auto px-6 space-y-6">
+        <div className="max-w-4xl mx-auto px-5 lg:px-[60px] space-y-6">
           <h2>What the Kangarobe is</h2>
           <p className="text-[var(--color-warm-gray-600)] max-w-3xl">
             A soft, full-coverage garment worn by the parent during kangaroo care. It is made of machine-washable 60% cotton and 40% polyester and comes in one size that fits most. A belt supports the baby. Snaps and loops across the shoulders and chest hold disposable, single-use Velcro&reg; wraps that secure respiratory, feeding and vascular lines. It is designed for low- and high-flow nasal cannula, CPAP and ventilator tubing. A vertical access window lets nurses do heel sticks and checks without interrupting kangaroo care.
@@ -83,7 +83,7 @@ export function EvidencePage() {
       </section>
 
       <section className="py-16 md:py-20 bg-[var(--color-warm-gray-50)]">
-        <div className="max-w-4xl mx-auto px-6 space-y-8">
+        <div className="max-w-4xl mx-auto px-5 lg:px-[60px] space-y-8">
           <h2>The study at a glance</h2>
           <dl className="divide-y divide-[var(--color-warm-gray-100)] border-y border-[var(--color-warm-gray-100)]">
             {atAGlance.map((item) => (
@@ -97,7 +97,7 @@ export function EvidencePage() {
       </section>
 
       <section id="results" className="py-16 md:py-20 scroll-mt-24">
-        <div className="max-w-4xl mx-auto px-6 space-y-10">
+        <div className="max-w-4xl mx-auto px-5 lg:px-[60px] space-y-10">
           <h2>Results</h2>
 
           <div className="grid sm:grid-cols-2 gap-6">
@@ -151,7 +151,7 @@ export function EvidencePage() {
       </section>
 
       <section id="safety" className="py-16 md:py-20 bg-[var(--color-warm-gray-50)] scroll-mt-24">
-        <div className="max-w-4xl mx-auto px-6 space-y-8">
+        <div className="max-w-4xl mx-auto px-5 lg:px-[60px] space-y-8">
           <h2>Safety findings and limitations</h2>
           <ul className="space-y-4 text-[var(--color-warm-gray-600)] list-disc pl-5">
             <li>The authors reported no safety events with the Kangarobe during the study.</li>
@@ -165,7 +165,7 @@ export function EvidencePage() {
       </section>
 
       <section id="regulatory" className="py-16 md:py-20 scroll-mt-24">
-        <div className="max-w-4xl mx-auto px-6 space-y-6">
+        <div className="max-w-4xl mx-auto px-5 lg:px-[60px] space-y-6">
           <h2>Regulatory status</h2>
           <p className="text-[var(--color-warm-gray-600)] max-w-3xl">
             The Kangarobe is a Class I medical device that is exempt from FDA premarket notification (510(k)). This means it did not need FDA clearance before it could be sold. It is not &ldquo;FDA approved&rdquo; or &ldquo;FDA cleared.&rdquo; Like all medical devices, it remains subject to the FDA&rsquo;s general controls.
@@ -180,7 +180,7 @@ export function EvidencePage() {
       </section>
 
       <section className="py-16 md:py-20 bg-[var(--color-warm-gray-50)]">
-        <div className="max-w-4xl mx-auto px-6 space-y-6">
+        <div className="max-w-4xl mx-auto px-5 lg:px-[60px] space-y-6">
           <h2>Disclosures</h2>
           <p className="text-[var(--color-warm-gray-600)]">
             Ruth Ann Crystal and Jules Sherman, two of the study&rsquo;s authors, are the inventors of the Kangarobe. The Kangarobe is made by Gold Health, LLC (Palo Alto, CA) and is covered by U.S. Patent No. 11,819,142.

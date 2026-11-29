@@ -25,7 +25,7 @@ export function ForParentsPage() {
   return (
     <div className="bg-white">
       <section className="bg-[var(--color-cream)] py-16 md:py-24">
-        <div className="max-w-3xl mx-auto px-6 space-y-6">
+        <div className="max-w-3xl mx-auto px-5 lg:px-[60px] space-y-6">
           <p className="text-xs font-normal uppercase tracking-[0.1em] text-[var(--color-primary-deep-teal)]">
             For parents
           </p>
@@ -37,7 +37,7 @@ export function ForParentsPage() {
       </section>
 
       <section id="kangaroo-care" className="py-16 md:py-20 scroll-mt-24">
-        <div className="max-w-3xl mx-auto px-6 space-y-6">
+        <div className="max-w-3xl mx-auto px-5 lg:px-[60px] space-y-6">
           <h2>Kangaroo care, explained</h2>
           <p className="text-[var(--color-warm-gray-600)]">
             Kangaroo care means holding your baby skin to skin on your chest. Research over more than 40 years links it to better bonding, weight gain, steadier breathing and heart rate, and lower stress for both baby and parent. A review of 31 trials with 15,559 babies found that, compared with usual care, kangaroo care lowered the risk of death during the birth hospital stay.
@@ -53,7 +53,7 @@ export function ForParentsPage() {
       </section>
 
       <section id="parent-voices" className="py-16 md:py-20 bg-[var(--color-warm-gray-50)] scroll-mt-24">
-        <div className="max-w-5xl mx-auto px-6 space-y-10">
+        <div className="max-w-5xl mx-auto px-5 lg:px-[60px] space-y-10">
           <h2 className="max-w-3xl">What parents told us</h2>
           <p className="text-[var(--color-warm-gray-600)] max-w-3xl">
             Twenty-five families used the Kangarobe in a Level IV NICU as part of a published study. Here is some of what parents said.
@@ -75,7 +75,7 @@ export function ForParentsPage() {
       </section>
 
       <section id="questions" className="py-16 md:py-20 scroll-mt-24">
-        <div className="max-w-3xl mx-auto px-6 space-y-6">
+        <div className="max-w-3xl mx-auto px-5 lg:px-[60px] space-y-6">
           <h2>Questions to ask your care team</h2>
           <ul className="space-y-3 list-disc pl-5 text-[var(--color-warm-gray-600)]">
             {questions.map((q) => (

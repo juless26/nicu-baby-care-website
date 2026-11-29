@@ -4,7 +4,7 @@ import { Link } from 'react-router';
 export function CallToAction() {
   return (
     <section className="py-20 md:py-24 bg-[var(--color-cream)] border-t border-[var(--color-warm-gray-100)]">
-      <div className="max-w-5xl mx-auto px-6 text-center">
+      <div className="max-w-5xl mx-auto px-5 lg:px-[60px] text-center">
         <h2 className="mb-6">
           Join Us in Making a Difference
         </h2>
