@@ -1,5 +1,5 @@
 import { Heart, Target, Eye, Users } from 'lucide-react';
-import nicuCare from '../../imports/110A0283-1-900x600.jpg';
+const rhinePhoto = 'https://cpqcc.org/files/styles/large_profile/public/W.%20Rhine.png';
 
 export function AboutPage() {
   return (
@@ -69,13 +69,21 @@ export function AboutPage() {
                 </p>
               </div>
             </div>
-            <div className="rounded-2xl overflow-hidden">
-              <img
-                src={nicuCare}
-                alt="Healthcare professional caring for baby in NICU"
-                className="w-full h-full object-cover"
-              />
-            </div>
+            <figure className="w-full max-w-sm mx-auto md:mx-0 md:justify-self-center">
+              <div className="rounded-2xl overflow-hidden">
+                <img
+                  src={rhinePhoto}
+                  alt="Dr. William Rhine"
+                  width={540}
+                  height={630}
+                  className="w-full h-auto object-cover"
+                />
+              </div>
+              <figcaption className="mt-3 text-sm text-[var(--color-warm-gray-600)]">
+                Dr. William Rhine, founder. Photo:{' '}
+                <a href="https://cpqcc.org/people/william-rhine" target="_blank" rel="noopener noreferrer" className="underline">CPQCC</a>
+              </figcaption>
+            </figure>
           </div>
         </div>
       </section>
