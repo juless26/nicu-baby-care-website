@@ -29,7 +29,7 @@ export function InternshipsPage() {
 
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
             <div className="text-center space-y-4">
-              <div className="w-16 h-16 mx-auto rounded-full bg-[var(--color-primary-deep-teal)]/20 flex items-center justify-center">
+              <div className="w-16 h-16 mx-auto rounded-full bg-[var(--color-primary-deep-teal)]/10 flex items-center justify-center">
                 <Heart className="w-8 h-8 text-[var(--color-primary-deep-teal)]" />
               </div>
               <h3>Meaningful Work</h3>
@@ -39,7 +39,7 @@ export function InternshipsPage() {
             </div>
 
             <div className="text-center space-y-4">
-              <div className="w-16 h-16 mx-auto rounded-full bg-[var(--color-primary-tint)]/30 flex items-center justify-center">
+              <div className="w-16 h-16 mx-auto rounded-full bg-[var(--color-primary-deep-teal)]/10 flex items-center justify-center">
                 <Lightbulb className="w-8 h-8 text-[var(--color-primary-deep-teal)]" />
               </div>
               <h3>Learn & Grow</h3>
@@ -49,7 +49,7 @@ export function InternshipsPage() {
             </div>
 
             <div className="text-center space-y-4">
-              <div className="w-16 h-16 mx-auto rounded-full bg-[var(--color-primary-tint)]/40 flex items-center justify-center">
+              <div className="w-16 h-16 mx-auto rounded-full bg-[var(--color-primary-deep-teal)]/10 flex items-center justify-center">
                 <Users className="w-8 h-8 text-[var(--color-primary-deep-teal)]" />
               </div>
               <h3>Network</h3>
@@ -59,7 +59,7 @@ export function InternshipsPage() {
             </div>
 
             <div className="text-center space-y-4">
-              <div className="w-16 h-16 mx-auto rounded-full bg-[var(--color-primary-tint)]/40 flex items-center justify-center">
+              <div className="w-16 h-16 mx-auto rounded-full bg-[var(--color-primary-deep-teal)]/10 flex items-center justify-center">
                 <Briefcase className="w-8 h-8 text-[var(--color-primary-deep-teal)]" />
               </div>
               <h3>Build Experience</h3>
