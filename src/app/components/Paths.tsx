@@ -5,7 +5,7 @@ const paths = [
   {
     audience: 'For parents',
     title: 'Your baby is in the NICU',
-    description: 'What kangaroo care is, why it helps, and what other NICU parents said about holding their baby in the Kangarobe.',
+    description: 'What kangaroo care is, why it helps, what other NICU parents told us, and questions to ask your care team.',
     links: [
       { label: 'Kangaroo care, explained', to: '/for-parents#kangaroo-care' },
       { label: 'What parents told us', to: '/for-parents#parent-voices' },
@@ -15,15 +15,14 @@ const paths = [
   },
   {
     audience: 'For clinicians and purchasers',
-    title: 'Bring the Kangarobe to your unit',
-    description: 'A feasibility study with 25 infant-parent pairs in a Level IV NICU, published in Children (2024).',
+    title: 'Products for your unit',
+    description: 'Each product page shares its evidence, safety findings and regulatory status.',
     links: [
-      { label: 'Study summary and results', to: '/products/kangarobe#results' },
-      { label: 'Safety findings and limitations', to: '/products/kangarobe#safety' },
-      { label: 'Regulatory status', to: '/products/kangarobe#regulatory' },
+      { label: 'Kangarobe: study, safety and regulatory status', to: '/products/kangarobe#evidence' },
+      { label: 'Vigil: in development', to: '/products/vigil' },
       { label: 'Contact us about your unit', to: '/contact' },
     ],
-    cta: { label: 'View the evidence', to: '/products/kangarobe#evidence' },
+    cta: { label: 'See our products', to: '/products' },
   },
 ];
 
