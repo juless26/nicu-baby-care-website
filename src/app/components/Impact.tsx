@@ -13,7 +13,7 @@ export function Impact() {
             </div>
 
             <h2>
-              Building the Future of Neonatal Care
+              Supporting the Future of Neonatal Care
             </h2>
 
             <div className="space-y-6">
