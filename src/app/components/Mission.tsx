@@ -38,7 +38,7 @@ export function Mission() {
               </p>
 
               <p>
-                From advanced monitoring systems to comfort-enhancing technologies, every product we support is designed with one goal in mind: giving NICU babies and their families hope for a healthier tomorrow.
+                From kangaroo-care technology to novel monitoring solutions, every product we support is designed with one goal in mind: giving NICU babies and their families hope for a healthier tomorrow.
               </p>
             </div>
           </div>
