@@ -24,7 +24,7 @@ const board: BoardMember[] = [
 
 export function AboutPage() {
   return (
-    <div className="pt-24 pb-16">
+    <div className="pb-16">
       {/* Hero Section */}
       <section className="bg-gradient-to-br from-[var(--color-primary-deep-teal)] to-[var(--color-primary-deep-teal)] text-white py-20">
         <div className="max-w-[1440px] mx-auto px-5 lg:px-[60px]">

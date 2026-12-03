@@ -20,7 +20,7 @@ export default function App() {
       <ScrollToHash />
       <div className="min-h-screen">
         <Header />
-        <main className="pt-16">
+        <main className="pt-[81px]">
           <Routes>
             <Route path="/" element={<HomePage />} />
             <Route path="/products" element={<ProductsPage />} />
