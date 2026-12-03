@@ -33,6 +33,9 @@ export function AboutPage() {
             <p className="text-xl text-white/90 leading-relaxed">
               We are a nonprofit organization dedicated to launching innovative products that transform care for premature and critically ill newborns in neonatal intensive care units worldwide.
             </p>
+            {/* Form 1023 has been filed with the IRS (confirmed by Jules, 2026-12-03).
+                Change to "501(c)(3)" only after the IRS sends its determination letter. */}
+            <p className="mt-4 text-sm text-white/80">501(c)(3) status pending</p>
           </div>
         </div>
       </section>
