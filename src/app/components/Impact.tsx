@@ -19,18 +19,18 @@ export function Impact() {
             <div className="space-y-6">
               <div className="border-l-2 border-[var(--color-primary-deep-teal)] pl-5">
                 <div>
-                  <h4 className="mb-2">Better Monitoring Technology</h4>
+                  <h4 className="mb-2">Monitoring Technology</h4>
                   <p className="text-[var(--color-warm-gray-600)]">
-                    We're working to develop advanced monitoring systems that can detect health issues earlier, allowing for faster intervention and better outcomes for premature babies.
+                    We're working to develop advanced monitoring systems that can detect health or safety issues earlier, allowing for faster intervention and better outcomes for premature babies.
                   </p>
                 </div>
               </div>
 
               <div className="border-l-2 border-[var(--color-primary-deep-teal)] pl-5">
                 <div>
-                  <h4 className="mb-2">Enhanced Comfort Solutions</h4>
+                  <h4 className="mb-2">Kangaroo Care Solutions</h4>
                   <p className="text-[var(--color-warm-gray-600)]">
-                    From innovative incubator designs to gentle positioning aids, we're supporting products that make NICU stays more comfortable for babies and less stressful for families.
+                    We support products that make kangaroo care in the NICU safer and more comfortable for families, and easier for nurses.
                   </p>
                 </div>
               </div>
