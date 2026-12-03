@@ -315,7 +315,7 @@ export function ForParentsPage() {
           aria-labelledby={`tab-${t.id}`}
           hidden={i !== active}
           tabIndex={0}
-          className="border-t-4 border-[var(--color-primary-deep-teal)] focus-visible:outline-none"
+          className="border-t-4 border-[var(--color-primary-deep-teal)] focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-[var(--color-primary-deep-teal)]"
         >
           {i === active && t.panel()}
         </div>

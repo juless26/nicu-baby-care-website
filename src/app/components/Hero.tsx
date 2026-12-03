@@ -21,13 +21,13 @@ export function Hero() {
           <div className="flex flex-wrap items-center gap-4 !mt-20">
             <Link
               to="/products"
-              className="px-6 py-3 rounded font-medium border border-[var(--color-primary-deep-teal)] bg-[var(--color-primary-deep-teal)] text-white transition-all duration-200 hover:bg-[var(--color-primary-deep-teal-hover)] hover:-translate-y-0.5 hover:shadow-[0_0_0_4px_rgba(44,95,111,0.15),0_8px_24px_rgba(44,95,111,0.35)] focus-visible:outline-none focus-visible:shadow-[0_0_0_4px_rgba(44,95,111,0.35)]"
+              className="px-6 py-3 rounded font-medium border border-[var(--color-primary-deep-teal)] bg-[var(--color-primary-deep-teal)] text-white transition-all duration-200 hover:bg-[var(--color-primary-deep-teal-hover)] hover:-translate-y-0.5 hover:shadow-[0_0_0_4px_rgba(44,95,111,0.15),0_8px_24px_rgba(44,95,111,0.35)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-primary-deep-teal)]"
             >
               See our products
             </Link>
             <Link
               to="/about"
-              className="px-6 py-3 rounded font-medium border border-[var(--color-primary-deep-teal)] text-[var(--color-primary-deep-teal)] transition-all duration-200 hover:bg-[#E3EEF0] hover:-translate-y-0.5 hover:shadow-[0_0_0_4px_rgba(44,95,111,0.12),0_8px_24px_rgba(44,95,111,0.22)] focus-visible:outline-none focus-visible:shadow-[0_0_0_4px_rgba(44,95,111,0.35)]"
+              className="px-6 py-3 rounded font-medium border border-[var(--color-primary-deep-teal)] text-[var(--color-primary-deep-teal)] transition-all duration-200 hover:bg-[#E3EEF0] hover:-translate-y-0.5 hover:shadow-[0_0_0_4px_rgba(44,95,111,0.12),0_8px_24px_rgba(44,95,111,0.22)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-primary-deep-teal)]"
             >
               About us
             </Link>

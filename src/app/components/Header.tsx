@@ -24,7 +24,7 @@ function NavLabel({ children }: { children: string }) {
     </span>
   );
 }
-const donateBase = 'px-5 py-2 rounded text-sm border border-[var(--color-primary-deep-teal)] text-[var(--color-primary-deep-teal)] text-center transition-[background-color,box-shadow,transform] duration-200 ease-out hover:bg-[var(--color-primary-tint)] hover:shadow-[0_0_14px_3px_rgba(44,95,111,0.35)] active:shadow-[0_0_20px_6px_rgba(44,95,111,0.5)] active:scale-[0.97] focus-visible:outline-none focus-visible:shadow-[0_0_0_3px_rgba(44,95,111,0.45)] motion-reduce:transition-none motion-reduce:active:scale-100';
+const donateBase = 'px-5 py-2 rounded text-sm border border-[var(--color-primary-deep-teal)] text-[var(--color-primary-deep-teal)] text-center transition-[background-color,box-shadow,transform] duration-200 ease-out hover:bg-[var(--color-primary-tint)] hover:shadow-[0_0_14px_3px_rgba(44,95,111,0.35)] active:shadow-[0_0_20px_6px_rgba(44,95,111,0.5)] active:scale-[0.97] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-primary-deep-teal)] motion-reduce:transition-none motion-reduce:active:scale-100';
 const donateClass = (active: boolean) => `${donateBase} ${active ? 'font-bold bg-[var(--color-primary-tint)]' : 'font-medium'}`;
 
 // The Products dropdown switches on automatically once there is more than one product.
