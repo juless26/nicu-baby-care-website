@@ -2,7 +2,7 @@ import missionPhoto from '../../imports/mission-premature-baby.jpg';
 
 export function Mission() {
   return (
-    <section className="pt-0 pb-20 md:pb-24 bg-white">
+    <section className="py-20 md:py-24 bg-white">
       <div className="max-w-[1440px] mx-auto px-5 lg:px-[60px]">
         <div className="grid md:grid-cols-5 gap-12 md:items-stretch">
           <div className="md:col-span-2">
@@ -38,7 +38,7 @@ export function Mission() {
               </p>
 
               <p>
-                From advanced monitoring systems to comfort-enhancing technologies, every product we support is designed with one goal in mind: giving NICU babies and their families hope for a healthier tomorrow.
+                From kangaroo-care technology to novel monitoring solutions, every product we support is designed with one goal in mind: giving NICU babies and their families hope for a healthier tomorrow.
               </p>
             </div>
           </div>
