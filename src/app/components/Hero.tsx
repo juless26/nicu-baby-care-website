@@ -18,16 +18,16 @@ export function Hero() {
             Our first product is the Kangarobe&trade;. More are in development.
           </p>
 
-          <div className="flex flex-wrap items-center gap-6">
+          <div className="flex flex-wrap items-center gap-4 !mt-20">
             <Link
               to="/products"
-              className="px-6 py-3 rounded font-medium bg-[var(--color-primary-deep-teal)] text-white hover:bg-[var(--color-primary-deep-teal-hover)] transition-colors"
+              className="px-6 py-3 rounded font-medium border border-[var(--color-primary-deep-teal)] bg-[var(--color-primary-deep-teal)] text-white transition-all duration-200 hover:bg-[var(--color-primary-deep-teal-hover)] hover:-translate-y-0.5 hover:shadow-[0_0_0_4px_rgba(44,95,111,0.15),0_8px_24px_rgba(44,95,111,0.35)] focus-visible:outline-none focus-visible:shadow-[0_0_0_4px_rgba(44,95,111,0.35)]"
             >
               See our products
             </Link>
             <Link
               to="/about"
-              className="font-medium text-[var(--color-primary-deep-teal)] underline underline-offset-4 hover:no-underline"
+              className="px-6 py-3 rounded font-medium border border-[var(--color-primary-deep-teal)] text-[var(--color-primary-deep-teal)] transition-all duration-200 hover:bg-[#E3EEF0] hover:-translate-y-0.5 hover:shadow-[0_0_0_4px_rgba(44,95,111,0.12),0_8px_24px_rgba(44,95,111,0.22)] focus-visible:outline-none focus-visible:shadow-[0_0_0_4px_rgba(44,95,111,0.35)]"
             >
               About us
             </Link>
