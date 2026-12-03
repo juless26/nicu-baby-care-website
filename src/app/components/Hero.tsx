@@ -34,7 +34,7 @@ export function Hero() {
           </div>
         </div>
 
-        <figure className="md:col-start-2 md:row-start-1 md:row-span-2">
+        <figure className="md:col-start-2 md:row-start-1 lg:row-span-2">
           <img
             src={kangarooCare}
             alt="A parent holding their baby skin to skin in the NICU while wearing the Kangarobe"
@@ -47,7 +47,7 @@ export function Hero() {
             </Link>
           </figcaption>
         </figure>
-        <div className="md:col-start-1 md:row-start-2 md:self-end border-t border-[var(--color-warm-gray-100)] pt-8">
+        <div className="md:col-span-2 md:row-start-2 lg:col-span-1 lg:col-start-1 lg:self-end border-t border-[var(--color-warm-gray-100)] pt-8">
           <dl className="grid grid-cols-3 gap-4 sm:gap-8">
             {stats.map((s) => (
               <div key={s.value} className="border-l first:border-l-0 pl-4 sm:pl-8 first:pl-0 border-[var(--color-warm-gray-100)]">

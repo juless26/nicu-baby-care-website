@@ -39,7 +39,7 @@ export function Header() {
   const aria = (active: boolean) => (active ? { 'aria-current': 'page' as const } : {});
 
   return (
-    <header className="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-sm border-b border-[var(--color-warm-gray-100)]">
+    <header className={`fixed top-0 left-0 right-0 z-50 ${mobileMenuOpen ? 'bg-white' : 'bg-white/95 backdrop-blur-sm'} border-b border-[var(--color-warm-gray-100)]`}>
       <div className="max-w-[1440px] mx-auto px-5 lg:px-[60px] py-4">
         <div className="flex items-center justify-between">
           <Link to="/" className="flex items-center gap-3" onClick={close}>
@@ -47,7 +47,7 @@ export function Header() {
             <span className="text-xl text-[var(--color-primary-deep-teal)] [font-family:Georgia,serif]">NICU Baby Care</span>
           </Link>
 
-          <nav className="hidden md:flex items-center gap-8" aria-label="Main">
+          <nav className="hidden lg:flex items-center gap-8" aria-label="Main">
             {!showProductMenu && <Link to="/products" className={navClass(isCurrent('/products'))} {...aria(isCurrent('/products'))}><NavLabel>Products</NavLabel></Link>}
             {showProductMenu && <div className="relative group">
               <Link to="/products" className={`${navClass(isCurrent('/products'))} inline-flex items-center gap-1`} aria-haspopup="true" {...aria(isCurrent('/products'))}>
@@ -81,7 +81,7 @@ export function Header() {
           </nav>
 
           <button
-            className="md:hidden p-2"
+            className="lg:hidden p-2"
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
             aria-label={mobileMenuOpen ? 'Close menu' : 'Open menu'}
             aria-expanded={mobileMenuOpen}
@@ -93,15 +93,15 @@ export function Header() {
         </div>
 
         {mobileMenuOpen && (
-          <nav className="md:hidden mt-4 py-4 border-t border-[var(--color-warm-gray-100)] flex flex-col gap-4" aria-label="Main">
-            <Link to="/products" className={navClass(isCurrent('/products'))} {...aria(pathname === '/products')} onClick={close}>Products</Link>
+          <nav className="lg:hidden mt-4 py-4 border-t border-[var(--color-warm-gray-100)] flex flex-col gap-1" aria-label="Main">
+            <Link to="/products" className={`${navClass(isCurrent('/products'))} py-1.5`} {...aria(pathname === '/products')} onClick={close}>Products</Link>
             {showProductMenu && products.map((p) => (
-              <Link key={p.slug} to={p.to} className={`${navClass(isCurrent(p.to))} pl-4 text-sm`} {...aria(isCurrent(p.to))} onClick={close}>{p.name}{p.trademark && <>&trade;</>}{p.inDevelopment && <span className="text-xs"> (in development)</span>}</Link>
+              <Link key={p.slug} to={p.to} className={`${navClass(isCurrent(p.to))} pl-4 py-1.5 text-sm`} {...aria(isCurrent(p.to))} onClick={close}>{p.name}{p.trademark && <>&trade;</>}{p.inDevelopment && <span className="text-xs"> (in development)</span>}</Link>
             ))}
             {navLinks.map((l) => (
-              <Link key={l.to} to={l.to} className={navClass(isCurrent(l.to))} {...aria(isCurrent(l.to))} onClick={close}>{l.label}</Link>
+              <Link key={l.to} to={l.to} className={`${navClass(isCurrent(l.to))} py-1.5`} {...aria(isCurrent(l.to))} onClick={close}>{l.label}</Link>
             ))}
-            <Link to="/donate" className={donateClass(isCurrent('/donate'))} {...aria(isCurrent('/donate'))} onClick={close}>Donate</Link>
+            <Link to="/donate" className={`${donateClass(isCurrent('/donate'))} mt-3`} {...aria(isCurrent('/donate'))} onClick={close}>Donate</Link>
           </nav>
         )}
       </div>

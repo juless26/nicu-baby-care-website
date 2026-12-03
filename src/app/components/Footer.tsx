@@ -18,20 +18,20 @@ export function Footer() {
 
           <div>
             <h4 className="mb-4 text-white">Quick Links</h4>
-            <ul className="space-y-3 text-white/70">
-              <li><Link to="/about" className="hover:text-white transition-colors">About Us</Link></li>
-              <li><Link to="/for-parents" className="hover:text-white transition-colors">For parents</Link></li>
-              <li><Link to="/products" className="hover:text-white transition-colors">Products</Link></li>
+            <ul className="space-y-1 text-white/70">
+              <li><Link to="/about" className="inline-block py-1 hover:text-white transition-colors">About Us</Link></li>
+              <li><Link to="/for-parents" className="inline-block py-1 hover:text-white transition-colors">For parents</Link></li>
+              <li><Link to="/products" className="inline-block py-1 hover:text-white transition-colors">Products</Link></li>
             </ul>
           </div>
 
           <div>
             <h4 className="mb-4 text-white">Get Involved</h4>
-            <ul className="space-y-3 text-white/70">
-              <li><Link to="/donate" className="hover:text-white transition-colors">Donate</Link></li>
-              <li><Link to="/partner" className="hover:text-white transition-colors">Partner With Us</Link></li>
-              <li><Link to="/internships" className="hover:text-white transition-colors">Internships</Link></li>
-              <li><Link to="/contact" className="hover:text-white transition-colors">Contact</Link></li>
+            <ul className="space-y-1 text-white/70">
+              <li><Link to="/donate" className="inline-block py-1 hover:text-white transition-colors">Donate</Link></li>
+              <li><Link to="/partner" className="inline-block py-1 hover:text-white transition-colors">Partner With Us</Link></li>
+              <li><Link to="/internships" className="inline-block py-1 hover:text-white transition-colors">Internships</Link></li>
+              <li><Link to="/contact" className="inline-block py-1 hover:text-white transition-colors">Contact</Link></li>
             </ul>
           </div>
         </div>
