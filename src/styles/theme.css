@@ -14,6 +14,7 @@
   --color-warm-gray-50: #F5F3EF;
   --color-warm-gray-100: #E8E5DF;
   --color-warm-gray-300: #C2BDB4;
+  --color-warm-gray-500: #8A847B; /* form field borders: 3:1 or better on white and warm gray (WCAG 1.4.11) */
   --color-warm-gray-600: #6B6762;
   --color-warm-gray-900: #2D2A26;
 
@@ -191,7 +192,20 @@
 
 @layer base {
   * {
-    @apply border-border outline-ring/50;
+    @apply border-border outline-ring;
+  }
+
+  /* Keyboard focus ring: solid deep teal, at least 3:1 against every background (WCAG 1.4.11, 2.4.7) */
+  :focus-visible {
+    outline: 2px solid var(--color-primary-deep-teal);
+    outline-offset: 2px;
+  }
+
+  /* Example text inside form fields: dark enough to read, 5.6:1 on white (WCAG 1.4.3) */
+  input::placeholder,
+  textarea::placeholder {
+    color: var(--color-warm-gray-600);
+    opacity: 1;
   }
 
   body {

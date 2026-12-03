@@ -93,7 +93,7 @@ export function ContactPage() {
                       required
                       value={formData.name}
                       onChange={handleChange}
-                      className="w-full px-4 py-3 rounded-lg border border-[var(--color-warm-gray-300)] bg-white focus:outline-none focus:ring-2 focus:ring-[var(--color-primary-deep-teal)]"
+                      className="w-full px-4 py-3 rounded-lg border border-[var(--color-warm-gray-500)] bg-white focus:outline-none focus:ring-2 focus:ring-[var(--color-primary-deep-teal)]"
                       placeholder="John Smith"
                     />
                   </div>
@@ -109,7 +109,7 @@ export function ContactPage() {
                       required
                       value={formData.email}
                       onChange={handleChange}
-                      className="w-full px-4 py-3 rounded-lg border border-[var(--color-warm-gray-300)] bg-white focus:outline-none focus:ring-2 focus:ring-[var(--color-primary-deep-teal)]"
+                      className="w-full px-4 py-3 rounded-lg border border-[var(--color-warm-gray-500)] bg-white focus:outline-none focus:ring-2 focus:ring-[var(--color-primary-deep-teal)]"
                       placeholder="john@example.com"
                     />
                   </div>
@@ -124,7 +124,7 @@ export function ContactPage() {
                       name="phone"
                       value={formData.phone}
                       onChange={handleChange}
-                      className="w-full px-4 py-3 rounded-lg border border-[var(--color-warm-gray-300)] bg-white focus:outline-none focus:ring-2 focus:ring-[var(--color-primary-deep-teal)]"
+                      className="w-full px-4 py-3 rounded-lg border border-[var(--color-warm-gray-500)] bg-white focus:outline-none focus:ring-2 focus:ring-[var(--color-primary-deep-teal)]"
                       placeholder="(555) 123-4567"
                     />
                   </div>
@@ -139,7 +139,7 @@ export function ContactPage() {
                       required
                       value={formData.interest}
                       onChange={handleChange}
-                      className="w-full px-4 py-3 rounded-lg border border-[var(--color-warm-gray-300)] bg-white focus:outline-none focus:ring-2 focus:ring-[var(--color-primary-deep-teal)]"
+                      className="w-full px-4 py-3 rounded-lg border border-[var(--color-warm-gray-500)] bg-white focus:outline-none focus:ring-2 focus:ring-[var(--color-primary-deep-teal)]"
                     >
                       <option value="">Select an option</option>
                       <option value="partnership">Partnership Opportunities</option>
@@ -162,7 +162,7 @@ export function ContactPage() {
                       value={formData.message}
                       onChange={handleChange}
                       rows={6}
-                      className="w-full px-4 py-3 rounded-lg border border-[var(--color-warm-gray-300)] bg-white focus:outline-none focus:ring-2 focus:ring-[var(--color-primary-deep-teal)] resize-none"
+                      className="w-full px-4 py-3 rounded-lg border border-[var(--color-warm-gray-500)] bg-white focus:outline-none focus:ring-2 focus:ring-[var(--color-primary-deep-teal)] resize-none"
                       placeholder="Tell us more about your interest..."
                     />
                   </div>
