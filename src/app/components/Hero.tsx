@@ -10,56 +10,54 @@ const stats = [
 export function Hero() {
   return (
     <section className="bg-[var(--color-cream)]">
-      <div className="max-w-[1440px] mx-auto px-5 lg:px-[60px] pt-16 md:pt-24 pb-12 md:pb-16 grid md:grid-cols-12 gap-12 md:gap-16 items-center">
-        <div className="md:col-span-5 space-y-8">
-          <p className="text-xs font-normal uppercase tracking-[0.1em] text-[var(--color-primary-deep-teal)]">
-            NICU Baby Care
+      <div className="max-w-[1440px] mx-auto px-5 lg:px-[60px] pt-10 md:pt-14 pb-16 md:pb-24 grid md:grid-cols-2 md:grid-rows-[auto_1fr] gap-x-16 gap-y-12">
+        <div className="space-y-8 md:col-start-1 md:row-start-1">
+          <h1>We support practical innovations for neonatal intensive care.</h1>
+
+          <p className="text-lg text-[var(--color-warm-gray-600)] max-w-xl">
+            Our first product is the Kangarobe&trade;. More are in development.
           </p>
 
-          <h1>
-            Helping NICU families hold their babies skin to skin, even with lines and tubes.
-          </h1>
-
-          <p className="text-lg text-[var(--color-warm-gray-600)]">
-            We support practical innovations for neonatal intensive care, starting with the Kangarobe&trade;, a garment that keeps a baby&rsquo;s medical lines secure during kangaroo care.
-          </p>
-
-          <div className="flex flex-wrap items-center gap-6">
+          <div className="flex flex-wrap items-center gap-4 !mt-20">
             <Link
-              to="/products/kangarobe#evidence"
-              className="px-6 py-3 rounded font-medium bg-[var(--color-primary-deep-teal)] text-white hover:bg-[var(--color-primary-deep-teal-hover)] transition-colors"
+              to="/products"
+              className="px-6 py-3 rounded font-medium border border-[var(--color-primary-deep-teal)] bg-[var(--color-primary-deep-teal)] text-white transition-all duration-200 hover:bg-[var(--color-primary-deep-teal-hover)] hover:-translate-y-0.5 hover:shadow-[0_0_0_4px_rgba(44,95,111,0.15),0_8px_24px_rgba(44,95,111,0.35)] focus-visible:outline-none focus-visible:shadow-[0_0_0_4px_rgba(44,95,111,0.35)]"
             >
-              See the research
+              See our products
             </Link>
             <Link
               to="/about"
-              className="font-medium text-[var(--color-primary-deep-teal)] underline underline-offset-4 hover:no-underline"
+              className="px-6 py-3 rounded font-medium border border-[var(--color-primary-deep-teal)] text-[var(--color-primary-deep-teal)] transition-all duration-200 hover:bg-[#E3EEF0] hover:-translate-y-0.5 hover:shadow-[0_0_0_4px_rgba(44,95,111,0.12),0_8px_24px_rgba(44,95,111,0.22)] focus-visible:outline-none focus-visible:shadow-[0_0_0_4px_rgba(44,95,111,0.35)]"
             >
               About us
             </Link>
           </div>
         </div>
 
-        <div className="md:col-span-7">
+        <figure className="md:col-start-2 md:row-start-1 md:row-span-2">
           <img
             src={kangarooCare}
             alt="A parent holding their baby skin to skin in the NICU while wearing the Kangarobe"
-            className="w-full aspect-[4/5] md:aspect-[5/6] object-cover"
+            className="w-full aspect-square object-cover"
           />
-        </div>
-      </div>
-      <div className="max-w-[1440px] mx-auto px-5 lg:px-[60px] pb-16 md:pb-24">
-        <div className="border-t border-[var(--color-warm-gray-100)] pt-12 md:pt-16">
-          <dl className="grid gap-10 sm:grid-cols-3 sm:gap-8">
+          <figcaption className="mt-3 text-sm text-[var(--color-warm-gray-600)]">
+            Pictured: the Kangarobe&trade; during kangaroo care.{' '}
+            <Link to="/products/kangarobe" className="text-[var(--color-primary-deep-teal)] underline underline-offset-4 hover:no-underline">
+              Learn about the Kangarobe
+            </Link>
+          </figcaption>
+        </figure>
+        <div className="md:col-start-1 md:row-start-2 md:self-end border-t border-[var(--color-warm-gray-100)] pt-8">
+          <dl className="grid grid-cols-3 gap-4 sm:gap-8">
             {stats.map((s) => (
-              <div key={s.value} className="sm:border-l sm:first:border-l-0 sm:pl-8 sm:first:pl-0 border-[var(--color-warm-gray-100)]">
+              <div key={s.value} className="border-l first:border-l-0 pl-4 sm:pl-8 first:pl-0 border-[var(--color-warm-gray-100)]">
                 <dt className="sr-only">{s.term}</dt>
-                <dd className="text-5xl md:text-6xl leading-none font-normal [font-family:Georgia,serif] text-[#484747]">{s.value}</dd>
-                <dd className="mt-4 text-base text-[var(--color-warm-gray-600)]">{s.label}</dd>
+                <dd className="text-3xl sm:text-4xl lg:text-5xl leading-none font-normal [font-family:Georgia,serif] text-[#484747]">{s.value}</dd>
+                <dd className="mt-3 text-sm sm:text-base text-[var(--color-warm-gray-600)]">{s.label}</dd>
               </div>
             ))}
           </dl>
-          <p className="mt-10 text-xs text-[var(--color-warm-gray-600)]">
+          <p className="mt-8 text-xs text-[var(--color-warm-gray-600)]">
             Sources:{' '}
             <a href="https://www.cdc.gov/nchs/products/databriefs/db507.htm" target="_blank" rel="noopener noreferrer" className="underline">CDC, Births in the United States, 2023</a>
             {' · '}
